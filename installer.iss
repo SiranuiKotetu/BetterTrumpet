@@ -1,7 +1,7 @@
 [Setup]
 AppName=BetterTrumpet
 AppVersion=3.5.3
-AppVerName=BetterTrumpet JP 3.5.3.1
+AppVerName=BetterTrumpet JP 3.5.3.2
 AppPublisher=xammen
 AppPublisherURL=https://bettertrumpet.hiii.boo
 AppSupportURL=https://github.com/xammen/BetterTrumpet/issues
@@ -21,11 +21,11 @@ DisableProgramGroupPage=yes
 PrivilegesRequired=lowest
 PrivilegesRequiredOverridesAllowed=dialog
 LicenseFile=LICENSE
-VersionInfoVersion=3.5.3.1
+VersionInfoVersion=3.5.3.2
 VersionInfoCompany=BetterTrumpet
 VersionInfoDescription=BetterTrumpet - Windows Volume Control
 VersionInfoProductName=BetterTrumpet JP
-VersionInfoProductVersion=3.5.3.1
+VersionInfoProductVersion=3.5.3.2
 MinVersion=10.0.17134
 
 [Languages]
@@ -105,6 +105,10 @@ Source: "Build\Release\runtimes\*"; DestDir: "{app}\runtimes"; Flags: ignorevers
 [InstallDelete]
 ; Left by 3.5.2 and earlier: the removed What's new page.
 Type: filesandordirs; Name: "{app}\AnnouncementsWeb"
+; Remove the previous settings bundle before installing the new one, so
+; stale hashed assets from older builds do not accumulate. InstallDelete
+; runs before files are copied, and [Files] re-creates SettingsWeb.
+Type: filesandordirs; Name: "{app}\SettingsWeb"
 
 [Icons]
 Name: "{group}\BetterTrumpet"; Filename: "{app}\BetterTrumpet.exe"

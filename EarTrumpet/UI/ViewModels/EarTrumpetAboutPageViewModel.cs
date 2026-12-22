@@ -163,7 +163,7 @@ namespace EarTrumpet.UI.ViewModels
             Glyph = "\xE946";
             Title = Properties.Resources.AboutTitle;
             Subtitle = Properties.Resources.SettingsAboutSubtitle;
-            AboutText = $"v{App.PackageVersion}.1";
+            AboutText = $"v{App.PackageVersion}.2";
 
             OpenGitHubCommand = new RelayCommand(OpenGitHub);
             OpenDiagnosticsCommand = new RelayCommand(OpenDiagnostics);

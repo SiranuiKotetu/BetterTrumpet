@@ -132,10 +132,13 @@ namespace EarTrumpet.UI.Views
                     throw new FileNotFoundException("The compiled settings bundle was not found.", indexPath);
                 }
 
+                // Versioned folder: the old "WebView2" profile could keep
+                // serving a stale cached index.html (and thus an old settings
+                // bundle) after an upgrade, hiding newly added sections.
                 var userDataPath = Path.Combine(
                     Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData),
                     "BetterTrumpet",
-                    "WebView2");
+                    "WebView2-v2");
                 Directory.CreateDirectory(userDataPath);
 
                 var environment = await CoreWebView2Environment.CreateAsync(null, userDataPath);
@@ -163,6 +166,18 @@ namespace EarTrumpet.UI.Views
                     Trace.WriteLine($"WebSettingsWindow WebView2 process failed: {args.ProcessFailedKind}");
                     Dispatcher.BeginInvoke(new Action(ShowLoadError));
                 };
+
+                // Belt and braces against a stale cached bundle: drop the
+                // HTTP disk cache before navigating. The settings UI is
+                // fully local, so nothing of value is cached.
+                try
+                {
+                    await core.Profile.ClearBrowsingDataAsync(CoreWebView2BrowsingDataKinds.DiskCache);
+                }
+                catch (Exception cacheEx)
+                {
+                    Trace.WriteLine($"WebSettingsWindow cache clear failed: {cacheEx}");
+                }
 
                 _isInitialized = true;
                 StartStatusTimer();
@@ -968,7 +983,7 @@ namespace EarTrumpet.UI.Views
                 },
                 status = new
                 {
-                    version = about?.AboutText ?? $"v{App.PackageVersion}.1",
+                    version = about?.AboutText ?? $"v{App.PackageVersion}.2",
                     health = LocalizeHealthSummary(about?.HealthSummary),
                     updateText = updates?.UpdateStatusText ?? string.Empty,
                     updateDetail = updates?.LastCheckText ?? string.Empty,
