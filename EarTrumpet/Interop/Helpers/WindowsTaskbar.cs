@@ -39,6 +39,10 @@ namespace EarTrumpet.Interop.Helpers
                 var state = new State
                 {
                     ContainingScreen = Screen.FromHandle(hWnd),
+                    // Position.Left is 0, so an undetected edge used to pin the
+                    // flyout to the left edge of the screen. Default to the
+                    // common bottom taskbar until detection proves otherwise.
+                    Location = Position.Bottom,
                 };
                 var appBarData = new APPBARDATA
                 {
@@ -60,13 +64,65 @@ namespace EarTrumpet.Interop.Helpers
                     if (state.ContainingScreen != null)
                     {
                         var screen = state.ContainingScreen;
+                        bool detected = false;
                         if (state.Size.Bottom == screen.Bounds.Bottom && state.Size.Top == screen.Bounds.Top)
                         {
                             state.Location = (state.Size.Left == screen.Bounds.Left) ? Position.Left : Position.Right;
+                            detected = true;
                         }
                         if (state.Size.Right == screen.Bounds.Right && state.Size.Left == screen.Bounds.Left)
                         {
                             state.Location = (state.Size.Top == screen.Bounds.Top) ? Position.Top : Position.Bottom;
+                            detected = true;
+                        }
+                        if (!detected)
+                        {
+                            // Taskbar does not span the full screen edge
+                            // (custom dock/top bar, hidden taskbar): derive
+                            // the edge from the rect shape and center.
+                            int width = state.Size.Right - state.Size.Left;
+                            int height = state.Size.Bottom - state.Size.Top;
+                            if (width > 0 && height > 0)
+                            {
+                                if (width >= height)
+                                {
+                                    int centerY = state.Size.Top + (height / 2);
+                                    state.Location = centerY < screen.Bounds.Top + (screen.Bounds.Height / 2) ? Position.Top : Position.Bottom;
+                                }
+                                else
+                                {
+                                    int centerX = state.Size.Left + (width / 2);
+                                    state.Location = centerX < screen.Bounds.Left + (screen.Bounds.Width / 2) ? Position.Left : Position.Right;
+                                }
+                            }
+                        }
+                    }
+                }
+
+                // With a custom dock/top bar replacing or hiding the real
+                // taskbar, detection above can report an edge that does not
+                // match the taskbar rect at all (e.g. Left for a wide,
+                // horizontal bar), which pins the flyout to the left edge.
+                // Sanity-check the edge against the rect shape and re-derive
+                // it from the rect center when they disagree.
+                if (state.ContainingScreen != null)
+                {
+                    var bounds = state.ContainingScreen.Bounds;
+                    int width = state.Size.Right - state.Size.Left;
+                    int height = state.Size.Bottom - state.Size.Top;
+                    if (width > 0 && height > 0)
+                    {
+                        bool rectIsHorizontal = width >= height;
+                        bool edgeIsHorizontal = state.Location == Position.Top || state.Location == Position.Bottom;
+                        if (rectIsHorizontal && !edgeIsHorizontal)
+                        {
+                            int centerY = state.Size.Top + (height / 2);
+                            state.Location = centerY < bounds.Top + (bounds.Height / 2) ? Position.Top : Position.Bottom;
+                        }
+                        else if (!rectIsHorizontal && edgeIsHorizontal)
+                        {
+                            int centerX = state.Size.Left + (width / 2);
+                            state.Location = centerX < bounds.Left + (bounds.Width / 2) ? Position.Left : Position.Right;
                         }
                     }
                 }
