@@ -11,6 +11,7 @@ export type SettingKey =
   | "useLogarithmicVolume"
   | "useVolumeTickSound"
   | "tickSoundIndex"
+  | "flyoutPositionIndex"
   | "notifyOnDeviceChange"
   | "showDeviceSwitchNotification"
   | "useFocusLostVolume"

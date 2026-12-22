@@ -2306,4 +2306,25 @@
   <data name="WebSettingsLanguageSystem" xml:space="preserve">
     <value>Windows と同じ</value>
   </data>
+  <data name="SettingsFlyoutPosition" xml:space="preserve">
+    <value>フライアウトの位置</value>
+  </data>
+  <data name="SettingsFlyoutPositionDesc" xml:space="preserve">
+    <value>音量フライアウトが開く位置です。カスタムドックや上部バーで変な場所に出る場合は、隅に固定してください。</value>
+  </data>
+  <data name="SettingsFlyoutPositionAuto" xml:space="preserve">
+    <value>自動（タスクバーに合わせる）</value>
+  </data>
+  <data name="SettingsFlyoutPositionTopRight" xml:space="preserve">
+    <value>右上</value>
+  </data>
+  <data name="SettingsFlyoutPositionBottomRight" xml:space="preserve">
+    <value>右下</value>
+  </data>
+  <data name="SettingsFlyoutPositionTopLeft" xml:space="preserve">
+    <value>左上</value>
+  </data>
+  <data name="SettingsFlyoutPositionBottomLeft" xml:space="preserve">
+    <value>左下</value>
+  </data>
 </root>

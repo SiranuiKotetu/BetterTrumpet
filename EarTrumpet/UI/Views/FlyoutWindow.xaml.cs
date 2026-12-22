@@ -138,7 +138,7 @@ namespace EarTrumpet.UI.Views
 
             Show();
             ApplyAcrylic(taskbar, force: false);
-            _surface.SetAxis(taskbar.Location);
+            _surface.SetAxis(EffectiveEdge(taskbar));
             PositionWindowRelativeToTaskbar(taskbar);
 
             FocusDefaultDevice();
@@ -589,6 +589,23 @@ namespace EarTrumpet.UI.Views
             return IntPtr.Zero;
         }
 
+        // Entrance/close travel axis: pinned corners slide from their own edge,
+        // Auto keeps following the detected taskbar edge.
+        private static WindowsTaskbar.Position EffectiveEdge(WindowsTaskbar.State taskbar)
+        {
+            switch (App.Settings.FlyoutPosition)
+            {
+                case FlyoutPositionKind.TopRight:
+                case FlyoutPositionKind.TopLeft:
+                    return WindowsTaskbar.Position.Top;
+                case FlyoutPositionKind.BottomRight:
+                case FlyoutPositionKind.BottomLeft:
+                    return WindowsTaskbar.Position.Bottom;
+                default:
+                    return taskbar.Location;
+            }
+        }
+
         private void PositionWindowRelativeToTaskbar(WindowsTaskbar.State taskbar)
         {
             _isRepositioning = true;
@@ -693,7 +710,29 @@ namespace EarTrumpet.UI.Views
 
             double top = 0;
             double left = 0;
-            switch (taskbar.Location)
+            var flyoutPosition = App.Settings.FlyoutPosition;
+            switch (flyoutPosition)
+            {
+                // Pinned corners ignore the detected taskbar edge entirely, so a
+                // custom dock/top bar cannot send the flyout to the wrong side.
+                case FlyoutPositionKind.TopRight:
+                    top = adjustedWorkingAreaTop + yOffset;
+                    left = adjustedWorkingAreaRight - flyoutWidth - xOffset;
+                    break;
+                case FlyoutPositionKind.BottomRight:
+                    top = adjustedWorkingAreaBottom - flyoutHeight - yOffset;
+                    left = adjustedWorkingAreaRight - flyoutWidth - xOffset;
+                    break;
+                case FlyoutPositionKind.TopLeft:
+                    top = adjustedWorkingAreaTop + yOffset;
+                    left = adjustedWorkingAreaLeft + xOffset;
+                    break;
+                case FlyoutPositionKind.BottomLeft:
+                    top = adjustedWorkingAreaBottom - flyoutHeight - yOffset;
+                    left = adjustedWorkingAreaLeft + xOffset;
+                    break;
+                default:
+                    switch (taskbar.Location)
             {
                 case WindowsTaskbar.Position.Left:
                     top = adjustedWorkingAreaBottom - flyoutHeight;
@@ -711,12 +750,17 @@ namespace EarTrumpet.UI.Views
                     top = adjustedWorkingAreaBottom - flyoutHeight - yOffset;
                     left = FlowDirection == FlowDirection.LeftToRight ? adjustedWorkingAreaRight - flyoutWidth - xOffset : adjustedWorkingAreaLeft + xOffset;
                     break;
+                    }
+                    break;
             }
 
             left = Clamp(left, adjustedWorkingAreaLeft + xOffset, adjustedWorkingAreaRight - flyoutWidth - xOffset);
             top = Clamp(top, adjustedWorkingAreaTop + yOffset, adjustedWorkingAreaBottom - flyoutHeight - yOffset);
 
-            bool anchorTop = taskbar.Location == WindowsTaskbar.Position.Top;
+            bool anchorTop = flyoutPosition == FlyoutPositionKind.TopRight ||
+                             flyoutPosition == FlyoutPositionKind.TopLeft ||
+                             (flyoutPosition == FlyoutPositionKind.Auto &&
+                              taskbar.Location == WindowsTaskbar.Position.Top);
             int growthRoom = _growingRows.Count > 0
                 ? GetRowGrowthRoom(containingScreen, (int)left, (int)top, (int)flyoutWidth, (int)flyoutHeight, anchorTop)
                 : 0;

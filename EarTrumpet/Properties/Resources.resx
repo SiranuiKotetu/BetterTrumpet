@@ -2364,4 +2364,25 @@ Details: {0}</value>
   <data name="WebSettingsLanguageSystem" xml:space="preserve">
     <value>Same as Windows</value>
   </data>
+  <data name="SettingsFlyoutPosition" xml:space="preserve">
+    <value>Flyout position</value>
+  </data>
+  <data name="SettingsFlyoutPositionDesc" xml:space="preserve">
+    <value>Where the volume flyout opens. Pin a corner if it opens on the wrong side with a custom dock or top bar.</value>
+  </data>
+  <data name="SettingsFlyoutPositionAuto" xml:space="preserve">
+    <value>Auto (follow taskbar)</value>
+  </data>
+  <data name="SettingsFlyoutPositionTopRight" xml:space="preserve">
+    <value>Top right</value>
+  </data>
+  <data name="SettingsFlyoutPositionBottomRight" xml:space="preserve">
+    <value>Bottom right</value>
+  </data>
+  <data name="SettingsFlyoutPositionTopLeft" xml:space="preserve">
+    <value>Top left</value>
+  </data>
+  <data name="SettingsFlyoutPositionBottomLeft" xml:space="preserve">
+    <value>Bottom left</value>
+  </data>
 </root>

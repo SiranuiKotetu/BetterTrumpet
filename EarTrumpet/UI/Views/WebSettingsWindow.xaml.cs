@@ -403,6 +403,9 @@ namespace EarTrumpet.UI.Views
                         }
                     }
                     break;
+                case "flyoutPositionIndex":
+                    App.Settings.FlyoutPosition = (FlyoutPositionKind)valueElement.GetInt32();
+                    break;
                 case "tickSoundIndex":
                     {
                         var kind = valueElement.GetInt32();
@@ -768,6 +771,10 @@ namespace EarTrumpet.UI.Views
                     ["volumeScaleTitle"] = R("SettingsVolumeScale"), ["volumeScaleDescription"] = R("SettingsVolumeScaleDesc"),
                     ["useLogarithmicVolume"] = R("SettingsUseLogarithmicVolume"), ["useVolumeTickSound"] = R("SettingsVolumeTickSound"),
                     ["tickSound"] = R("SettingsTickSound"), ["tickSoundDescription"] = R("SettingsTickSoundDesc"),
+                    ["flyoutPosition"] = R("SettingsFlyoutPosition"), ["flyoutPositionDescription"] = R("SettingsFlyoutPositionDesc"),
+                    ["flyoutPosition0"] = R("SettingsFlyoutPositionAuto"), ["flyoutPosition1"] = R("SettingsFlyoutPositionTopRight"),
+                    ["flyoutPosition2"] = R("SettingsFlyoutPositionBottomRight"), ["flyoutPosition3"] = R("SettingsFlyoutPositionTopLeft"),
+                    ["flyoutPosition4"] = R("SettingsFlyoutPositionBottomLeft"),
                     ["tickSound0"] = R("SettingsTickSoundClassic"), ["tickSound1"] = R("SettingsTickSoundCrystal"),
                     ["tickSound2"] = R("SettingsTickSoundLow"), ["tickSound3"] = R("SettingsTickSoundMuffled"),
                     ["tickSound4"] = R("SettingsTickSoundSharp"),
@@ -897,6 +904,7 @@ namespace EarTrumpet.UI.Views
                     useLogarithmicVolume = App.Settings.UseLogarithmicVolume,
                     useVolumeTickSound = App.Settings.UseVolumeTickSound,
                     tickSoundIndex = (int)App.Settings.TickSound,
+                    flyoutPositionIndex = (int)App.Settings.FlyoutPosition,
                     notifyOnDeviceChange = App.Settings.NotifyOnDefaultDeviceChange,
                     showDeviceSwitchNotification = App.Settings.ShowDeviceSwitchNotification,
                     useFocusLostVolume = App.Settings.UseFocusLostVolume,

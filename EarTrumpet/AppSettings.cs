@@ -36,6 +36,19 @@ namespace EarTrumpet
         Sharp = 4,     // Assets/tick-sharp.wav
     }
 
+    /// <summary>Where the flyout opens. Auto follows the detected taskbar edge;
+    /// the corner values pin it to that corner of the work area, which helps
+    /// when a custom dock/top bar makes taskbar detection unreliable.
+    /// Stored as its int value.</summary>
+    public enum FlyoutPositionKind
+    {
+        Auto = 0,
+        TopRight = 1,
+        BottomRight = 2,
+        TopLeft = 3,
+        BottomLeft = 4,
+    }
+
     public class AppSettings
     {
         public event EventHandler<bool> UseLegacyIconChanged;
@@ -1401,6 +1414,16 @@ namespace EarTrumpet
         {
             get => _settings.Get("UseVolumeTickSound", true);
             set => _settings.Set("UseVolumeTickSound", value);
+        }
+
+        public FlyoutPositionKind FlyoutPosition
+        {
+            get
+            {
+                var val = _settings.Get("FlyoutPosition", 0);
+                return System.Enum.IsDefined(typeof(FlyoutPositionKind), val) ? (FlyoutPositionKind)val : FlyoutPositionKind.Auto;
+            }
+            set => _settings.Set("FlyoutPosition", (int)value);
         }
 
         public TickSoundKind TickSound
