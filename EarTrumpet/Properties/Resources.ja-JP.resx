@@ -1,110 +1,52 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
-<root>
-  <!-- 
-    Microsoft ResX Schema 
-    
-    Version 2.0
-    
-    The primary goals of this format is to allow a simple XML format 
-    that is mostly human readable. The generation and parsing of the 
-    various data types are done through the TypeConverter classes 
-    associated with the data types.
-    
-    Example:
-    
-    ... ado.net/XML headers & schema ...
-    <resheader name="resmimetype">text/microsoft-resx</resheader>
-    <resheader name="version">2.0</resheader>
-    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
-    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
-    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
-    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
-    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
-        <value>[base64 mime encoded serialized .NET Framework object]</value>
-    </data>
-    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
-        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
-        <comment>This is a comment</comment>
-    </data>
-                
-    There are any number of "resheader" rows that contain simple 
-    name/value pairs.
-    
-    Each data row contains a name, and value. The row also contains a 
-    type or mimetype. Type corresponds to a .NET class that support 
-    text/value conversion through the TypeConverter architecture. 
-    Classes that don't support this are serialized and stored with the 
-    mimetype set.
-    
-    The mimetype is used for serialized objects, and tells the 
-    ResXResourceReader how to depersist the object. This is currently not 
-    extensible. For a given mimetype the value must be set accordingly:
-    
-    Note - application/x-microsoft.net.object.binary.base64 is the format 
-    that the ResXResourceWriter will generate, however the reader can 
-    read any of the formats listed below.
-    
-    mimetype: application/x-microsoft.net.object.binary.base64
-    value   : The object must be serialized with 
-            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
-            : and then encoded with base64 encoding.
-    
-    mimetype: application/x-microsoft.net.object.soap.base64
-    value   : The object must be serialized with 
-            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
-            : and then encoded with base64 encoding.
-
-    mimetype: application/x-microsoft.net.object.bytearray.base64
-    value   : The object must be serialized into a byte array 
-            : using a System.ComponentModel.TypeConverter
-            : and then encoded with base64 encoding.
-    -->
-  <xsd:schema xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" id="root">
-    <xsd:import namespace="http://www.w3.org/XML/1998/namespace"/>
-    <xsd:element name="root" msdata:IsDataSet="true">
-      <xsd:complexType>
-        <xsd:choice maxOccurs="unbounded">
-          <xsd:element name="metadata">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" use="required" type="xsd:string"/>
-              <xsd:attribute name="type" type="xsd:string"/>
-              <xsd:attribute name="mimetype" type="xsd:string"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="assembly">
-            <xsd:complexType>
-              <xsd:attribute name="alias" type="xsd:string"/>
-              <xsd:attribute name="name" type="xsd:string"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="data">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1"/>
-              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3"/>
-              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4"/>
-              <xsd:attribute ref="xml:space"/>
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="resheader">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required"/>
-            </xsd:complexType>
-          </xsd:element>
-        </xsd:choice>
-      </xsd:complexType>
-    </xsd:element>
-  </xsd:schema>
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  
+  <xs:schema id="root">
+    <xs:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xs:element name="root" ns1:IsDataSet="true">
+      <xs:complexType>
+        <xs:choice maxOccurs="unbounded">
+          <xs:element name="metadata">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="value" type="xsd:string" minOccurs="0" />
+              </xs:sequence>
+              <xs:attribute name="name" use="required" type="xsd:string" />
+              <xs:attribute name="type" type="xsd:string" />
+              <xs:attribute name="mimetype" type="xsd:string" />
+              <xs:attribute ref="xml:space" />
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="assembly">
+            <xs:complexType>
+              <xs:attribute name="alias" type="xsd:string" />
+              <xs:attribute name="name" type="xsd:string" />
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="data">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="value" type="xsd:string" minOccurs="0" ns1:Ordinal="1" />
+                <xs:element name="comment" type="xsd:string" minOccurs="0" ns1:Ordinal="2" />
+              </xs:sequence>
+              <xs:attribute name="name" type="xsd:string" use="required" ns1:Ordinal="1" />
+              <xs:attribute name="type" type="xsd:string" ns1:Ordinal="3" />
+              <xs:attribute name="mimetype" type="xsd:string" ns1:Ordinal="4" />
+              <xs:attribute ref="xml:space" />
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="resheader">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="value" type="xsd:string" minOccurs="0" ns1:Ordinal="1" />
+              </xs:sequence>
+              <xs:attribute name="name" type="xsd:string" use="required" />
+            </xs:complexType>
+          </xs:element>
+        </xs:choice>
+      </xs:complexType>
+    </xs:element>
+  </xs:schema>
   <resheader name="resmimetype">
     <value>text/microsoft-resx</value>
   </resheader>
@@ -125,6 +67,39 @@
   </data>
   <data name="ContextMenuSendFeedback" xml:space="preserve">
     <value>意見を送信</value>
+  </data>
+  <data name="ContextMenuHiddenAppsTitleFormat" xml:space="preserve">
+    <value>非表示のアプリ項目 ({0})</value>
+  </data>
+  <data name="TrayOpenVolumeMixer" xml:space="preserve">
+    <value>音量ミキサーを開く</value>
+  </data>
+  <data name="TrayOpenSettings" xml:space="preserve">
+    <value>設定を開く</value>
+  </data>
+  <data name="TrayOpenSettingsNew" xml:space="preserve">
+    <value>設定を開く (ベータ)</value>
+  </data>
+  <data name="TrayShowOnboarding" xml:space="preserve">
+    <value>オンボーディングを表示</value>
+  </data>
+  <data name="TrayStarProject" xml:space="preserve">
+    <value>GitHub でスターを付ける</value>
+  </data>
+  <data name="TrayWindowsAudioTools" xml:space="preserve">
+    <value>Windows のオーディオツール</value>
+  </data>
+  <data name="ContextMenuRestoreAllHiddenApps" xml:space="preserve">
+    <value>非表示のアプリ項目をすべて復元</value>
+  </data>
+  <data name="ContextMenuRestoreHiddenAppsForDeviceFormat" xml:space="preserve">
+    <value>{0} ({1})</value>
+  </data>
+  <data name="ContextMenuHiddenDevicesTitleFormat" xml:space="preserve">
+    <value>非表示のデバイス ({0})</value>
+  </data>
+  <data name="ContextMenuRestoreAllHiddenDevices" xml:space="preserve">
+    <value>非表示のデバイスをすべて表示</value>
   </data>
   <data name="FullWindowTitleText" xml:space="preserve">
     <value>EarTrumpet 音量ミキサー</value>
@@ -192,6 +167,159 @@
   <data name="MoveButtonAccessibleText" xml:space="preserve">
     <value>このアプリを再生デバイスに登録</value>
   </data>
+  <data name="HideAppEntryButtonText" xml:space="preserve">
+    <value>このアプリ項目を非表示にする</value>
+  </data>
+  <data name="HardMuteAppButtonText" xml:space="preserve">
+    <value>このアプリを強制的にミュート</value>
+  </data>
+  <data name="HardMuteAppMenuText" xml:space="preserve">
+    <value>ミュートを維持する（再起動後も）</value>
+  </data>
+  <data name="HardMuteAppMenuDisableText" xml:space="preserve">
+    <value>ミュート維持を停止</value>
+  </data>
+  <data name="VolumeRuleAppButtonText" xml:space="preserve">
+    <value>このアプリの音量を記憶する</value>
+  </data>
+  <data name="VolumeRuleLockButtonText" xml:space="preserve">
+    <value>現在の音量でロック</value>
+  </data>
+  <data name="VolumeRuleUnlockButtonText" xml:space="preserve">
+    <value>このアプリの音量ロックを解除する</value>
+  </data>
+  <data name="VolumeRuleLaunchButtonText" xml:space="preserve">
+    <value>起動時の音量を設定</value>
+  </data>
+  <data name="VolumeRuleMenuLaunchText" xml:space="preserve">
+    <value>起動時の音量</value>
+  </data>
+  <data name="VolumeRuleMenuLockText" xml:space="preserve">
+    <value>次の音量でロック</value>
+  </data>
+  <data name="VolumeRuleMenuNoneText" xml:space="preserve">
+    <value>音量ルールなし</value>
+  </data>
+  <data name="VolumeRulePercentFormatText" xml:space="preserve">
+    <value>{0}%</value>
+  </data>
+  <data name="VolumeRuleUseCurrentFormatText" xml:space="preserve">
+    <value>現在の音量 ({0}%)</value>
+  </data>
+  <data name="AppRulesSettingsPageText" xml:space="preserve">
+    <value>アプリ ルール</value>
+  </data>
+  <data name="AppRulesSettingsPageSubtitle" xml:space="preserve">
+    <value>ミュート、フォーカス喪失、音量の動作を個別に設定した、保存済みのアプリプロファイル</value>
+  </data>
+  <data name="FolderVolumeRulesHeaderText" xml:space="preserve">
+    <value>フォルダーの既定値</value>
+  </data>
+  <data name="FolderVolumeRulesAddButtonText" xml:space="preserve">
+    <value>フォルダーを追加</value>
+  </data>
+  <data name="FolderVolumeRulesEmptyText" xml:space="preserve">
+    <value>カスタム フォルダーはまだありません。</value>
+  </data>
+  <data name="FolderVolumeRulesFolderText" xml:space="preserve">
+    <value>フォルダー</value>
+  </data>
+  <data name="FolderVolumeRulesBrowseButtonText" xml:space="preserve">
+    <value>フォルダーを選択</value>
+  </data>
+  <data name="FolderVolumeRulesRemoveButtonText" xml:space="preserve">
+    <value>フォルダールールを削除</value>
+  </data>
+  <data name="FolderVolumeRulesBrowseDialogTitle" xml:space="preserve">
+    <value>フォルダーを選択</value>
+  </data>
+  <data name="FolderVolumeRulesVolumeText" xml:space="preserve">
+    <value>開始時の音量</value>
+  </data>
+  <data name="AppRulesListHeaderText" xml:space="preserve">
+    <value>アプリプロファイル</value>
+  </data>
+  <data name="AppRulesListHeaderDesc" xml:space="preserve">
+    <value>プロファイルは削除するまでここに残ります。以下の動作はそれぞれ個別に有効にできます。</value>
+  </data>
+  <data name="AppRulesAddHeaderText" xml:space="preserve">
+    <value>アプリ プロファイルを追加</value>
+  </data>
+  <data name="AppRulesAddRuleButtonText" xml:space="preserve">
+    <value>ルールを追加</value>
+  </data>
+  <data name="AppRulesAddHeaderDesc" xml:space="preserve">
+    <value>アプリを追加すると、ここに保存されるだけです。追加後に必要な動作を選択してください。</value>
+  </data>
+  <data name="AppRulesAddPlaceholderText" xml:space="preserve">
+    <value>実行ファイル名 (例: steam.exe)</value>
+  </data>
+  <data name="AppRulesAddButtonText" xml:space="preserve">
+    <value>追加</value>
+  </data>
+  <data name="AppRulesBrowseButtonText" xml:space="preserve">
+    <value>参照…</value>
+  </data>
+  <data name="AppRulesBrowseDialogTitle" xml:space="preserve">
+    <value>アプリケーションを選択</value>
+  </data>
+  <data name="AppRulesBrowseDialogFilter" xml:space="preserve">
+    <value>アプリケーション (*.exe)|*.exe</value>
+  </data>
+  <data name="AppRulesClearAllButtonText" xml:space="preserve">
+    <value>すべて削除</value>
+  </data>
+  <data name="AppRulesClearAllConfirmTitle" xml:space="preserve">
+    <value>すべてのアプリルールを削除</value>
+  </data>
+  <data name="AppRulesClearAllConfirmText" xml:space="preserve">
+    <value>保存済みのアプリルールをすべて削除しますか？ミュート中のアプリは、ミュートを解除するまでそのままです。</value>
+  </data>
+  <data name="AppRulesEmptyText" xml:space="preserve">
+    <value>アプリプロファイルはまだありません。ここで追加するか、フライアウト内のアプリメニューから追加してください。</value>
+  </data>
+  <data name="AppRulesHardMuteColumnText" xml:space="preserve">
+    <value>ミュートを維持</value>
+  </data>
+  <data name="AppRulesVolumeColumnText" xml:space="preserve">
+    <value>音量</value>
+  </data>
+  <data name="AppRulesVolumeBehaviorText" xml:space="preserve">
+    <value>音量の動作</value>
+  </data>
+  <data name="AppRulesTargetVolumeText" xml:space="preserve">
+    <value>目標音量</value>
+  </data>
+  <data name="AppRulesRemoveButtonText" xml:space="preserve">
+    <value>このアプリ プロファイルを削除</value>
+  </data>
+  <data name="AppRulesModeNoneText" xml:space="preserve">
+    <value>音量ルールなし</value>
+  </data>
+  <data name="AppRulesNoActiveActionsText" xml:space="preserve">
+    <value>有効な動作がありません。このプロファイルは削除するまで保存されたままです。</value>
+  </data>
+  <data name="AppRulesModeLaunchText" xml:space="preserve">
+    <value>起動時に設定</value>
+  </data>
+  <data name="AppRulesModeLaunchDesc" xml:space="preserve">
+    <value>目標の音量を 1 回だけ適用</value>
+  </data>
+  <data name="AppRulesModeLockText" xml:space="preserve">
+    <value>ロック</value>
+  </data>
+  <data name="AppRulesModeLockDesc" xml:space="preserve">
+    <value>正確なレベルを維持</value>
+  </data>
+  <data name="AppRulesStatusRunningText" xml:space="preserve">
+    <value>実行中</value>
+  </data>
+  <data name="AppRulesStatusNotRunningText" xml:space="preserve">
+    <value>実行されていません</value>
+  </data>
+  <data name="AppRulesSharedExeWarningText" xml:space="preserve">
+    <value>ルールは実行可能ファイル名をキーとしているため、同じアプリの複数のウィンドウやタブにまとめて適用されます。</value>
+  </data>
   <data name="SettingsOpenEarTrumpetText" xml:space="preserve">
     <value>タスクバーのポップアップを開く</value>
   </data>
@@ -200,6 +328,24 @@
   </data>
   <data name="MoreCommandsAccessibleText" xml:space="preserve">
     <value>他のコマンド</value>
+  </data>
+  <data name="RestoreHiddenAppsForDevice" xml:space="preserve">
+    <value>このデバイスの非表示アプリ項目を復元</value>
+  </data>
+  <data name="RestoreHiddenAppsForDeviceAll" xml:space="preserve">
+    <value>このデバイスですべて復元</value>
+  </data>
+  <data name="HideDeviceButtonText" xml:space="preserve">
+    <value>このデバイスを非表示</value>
+  </data>
+  <data name="SetAsDefaultDeviceText" xml:space="preserve">
+    <value>既定のデバイスに設定</value>
+  </data>
+  <data name="RestoreHiddenDevices" xml:space="preserve">
+    <value>非表示のデバイスを表示</value>
+  </data>
+  <data name="RestoreHiddenDevicesAll" xml:space="preserve">
+    <value>非表示のデバイスをすべて表示</value>
   </data>
   <data name="MutedText" xml:space="preserve">
     <value>ミュート</value>
@@ -292,6 +438,9 @@
   </data>
   <data name="PrivacyPolicyText" xml:space="preserve">
     <value>プライバシー ポリシー</value>
+  </data>
+  <data name="PrivacyCheckboxText" xml:space="preserve">
+    <value>匿名の使用状況 ping を送信</value>
   </data>
   <data name="ActionAdditionalText" xml:space="preserve">
     <value>かつ</value>
@@ -640,5 +789,1521 @@
   </data>
   <data name="SettingsAbsoluteVolumeUpText" xml:space="preserve">
     <value>すべてのデバイスの音量を上げる</value>
+  </data>
+  <data name="OpenAppsVolume_Windows10_Text" xml:space="preserve">
+    <value>アプリの音量とデバイスの基本設定</value>
+  </data>
+  <data name="OpenAppsVolume_Windows11_Text" xml:space="preserve">
+    <value>音量ミキサー</value>
+  </data>
+  <data name="MouseSettingsPageText" xml:space="preserve">
+    <value>マウス設定</value>
+  </data>
+  <data name="SettingsUseScrollWheelInTray" xml:space="preserve">
+    <value>トレイ アイコンにホバーしているときにスクロール ホイールで音量を変更</value>
+  </data>
+  <data name="SettingsUseGlobalMouseWheelHook" xml:space="preserve">
+    <value>フライアウト表示中にスクロールホイールで音量を変更する</value>
+  </data>
+  <data name="CommunitySettingsPageText" xml:space="preserve">
+    <value>コミュニティ設定</value>
+  </data>
+  <data name="SettingsUseLogarithmicVolume" xml:space="preserve">
+    <value>対数音量スケールを使用する</value>
+  </data>
+  <data name="ForkAttributionText" xml:space="preserve">
+    <value>File-New-Project による EarTrumpet のフォーク</value>
+  </data>
+  <data name="AppDisplayName" xml:space="preserve">
+    <value>BetterTrumpet</value>
+  </data>
+  <data name="SettingsUseSmoothAnimation" xml:space="preserve">
+    <value>スムーズな音量アニメーションを使用</value>
+  </data>
+  <data name="SettingsAnimationSpeed" xml:space="preserve">
+    <value>アニメーション速度:</value>
+  </data>
+  <data name="CustomizationSettingsPageText" xml:space="preserve">
+    <value>カスタマイズ</value>
+  </data>
+  <data name="CustomizationCategoryTitle" xml:space="preserve">
+    <value>外観</value>
+  </data>
+  <data name="CustomizationCategoryDescription" xml:space="preserve">
+    <value>テーマ、色、メディアポップアップ、パフォーマンス</value>
+  </data>
+  <data name="AppCategoryTitle" xml:space="preserve">
+    <value>アプリケーション</value>
+  </data>
+  <data name="AppCategoryDescription" xml:space="preserve">
+    <value>バージョン、更新、プライバシー</value>
+  </data>
+  <data name="GeneralSettingsPageText" xml:space="preserve">
+    <value>全般</value>
+  </data>
+  <data name="GeneralSettingsPageSubtitle" xml:space="preserve">
+    <value>起動、トレイアイコン、ツールチップ、非表示アプリ。</value>
+  </data>
+  <data name="VolumeMouseSettingsPageText" xml:space="preserve">
+    <value>音量とマウス</value>
+  </data>
+  <data name="VolumeMouseSettingsPageSubtitle" xml:space="preserve">
+    <value>スクロール ホイールの動作と音量のスケーリング。</value>
+  </data>
+  <data name="PerformanceSettingsPageText" xml:space="preserve">
+    <value>パフォーマンス</value>
+  </data>
+  <data name="PerformanceSettingsPageSubtitle" xml:space="preserve">
+    <value>更新頻度、アニメーション、バッテリー使用量を調整します。</value>
+  </data>
+  <data name="AppearanceSettingsPageText" xml:space="preserve">
+    <value>外観</value>
+  </data>
+  <data name="AppearanceSettingsPageSubtitle" xml:space="preserve">
+    <value>デスクトップでの BetterTrumpet の見た目をカスタマイズします。</value>
+  </data>
+  <data name="MediaPopupSettingsPageText" xml:space="preserve">
+    <value>メディアポップアップ</value>
+  </data>
+  <data name="MediaPopupSettingsPageSubtitle" xml:space="preserve">
+    <value>トレイにホバーしたときのメディアコントロールの表示を制御します。</value>
+  </data>
+  <data name="QuickTrumpetSettingsPageText" xml:space="preserve">
+    <value>QuickTrumpet</value>
+  </data>
+  <data name="QuickTrumpetSettingsPageSubtitle" xml:space="preserve">
+    <value>既定のデバイスと音量を、ここから、ショートカット、Raycast、または bt CLI でまとめて切り替えます。</value>
+  </data>
+  <data name="UpdatesSettingsPageText" xml:space="preserve">
+    <value>更新</value>
+  </data>
+  <data name="UpdatesSettingsPageSubtitle" xml:space="preserve">
+    <value>新しいバージョンの通知とインストールのタイミングを選択します。</value>
+  </data>
+  <data name="PrivacySettingsPageText" xml:space="preserve">
+    <value>プライバシーとデータ</value>
+  </data>
+  <data name="PrivacySettingsPageSubtitle" xml:space="preserve">
+    <value>テレメトリ、設定のバックアップ、診断。</value>
+  </data>
+  <data name="SettingsUseCustomSliderColors" xml:space="preserve">
+    <value>カスタムスライダー色を使用する</value>
+  </data>
+  <data name="SettingsSliderThumbColor" xml:space="preserve">
+    <value>つまみの色：</value>
+  </data>
+  <data name="SettingsSliderTrackFillColor" xml:space="preserve">
+    <value>トラックの塗りつぶし色:</value>
+  </data>
+  <data name="SettingsSliderTrackBackgroundColor" xml:space="preserve">
+    <value>トラックの背景色:</value>
+  </data>
+  <data name="SettingsPeakMeterColor" xml:space="preserve">
+    <value>ピークメーターの色:</value>
+  </data>
+  
+  <data name="SettingsCustomColors" xml:space="preserve">
+    <value>カスタムカラー</value>
+  </data>
+  <data name="SettingsCustomColorsDesc" xml:space="preserve">
+    <value>音量スライダーの外観をカスタマイズ</value>
+  </data>
+  <data name="SettingsWindowOpacity" xml:space="preserve">
+    <value>ウィンドウ背景の不透明度</value>
+  </data>
+  <data name="SettingsWindowOpacityDesc" xml:space="preserve">
+    <value>値を下げるほど、アクリルのぼかしがより見えるようになります</value>
+  </data>
+  <data name="SettingsTabDynamic" xml:space="preserve">
+    <value>ダイナミック</value>
+  </data>
+  <data name="SettingsTabPresets" xml:space="preserve">
+    <value>プリセット</value>
+  </data>
+  <data name="SettingsTabCustom" xml:space="preserve">
+    <value>カスタム</value>
+  </data>
+  <data name="SettingsLivePreview" xml:space="preserve">
+    <value>ライブプレビュー</value>
+  </data>
+  <data name="SettingsColorPalette" xml:space="preserve">
+    <value>カラーパレット</value>
+  </data>
+  <data name="SettingsSliderColors" xml:space="preserve">
+    <value>スライダーの色</value>
+  </data>
+  <data name="SettingsWindowColors" xml:space="preserve">
+    <value>ウィンドウの色</value>
+  </data>
+  <data name="SettingsWindowBgColor" xml:space="preserve">
+    <value>ウィンドウの背景</value>
+  </data>
+  <data name="SettingsTextColor" xml:space="preserve">
+    <value>文字色</value>
+  </data>
+  <data name="SettingsAccentGlowColor" xml:space="preserve">
+    <value>アクセントの発光</value>
+  </data>
+  <data name="SettingsMyThemes" xml:space="preserve">
+    <value>マイ テーマ</value>
+  </data>
+  <data name="SettingsSaveTheme" xml:space="preserve">
+    <value>保存</value>
+  </data>
+  <data name="SettingsResetToDefault" xml:space="preserve">
+    <value>既定値にリセット</value>
+  </data>
+  <data name="SettingsThemeNamePlaceholder" xml:space="preserve">
+    <value>テーマ名...</value>
+  </data>
+  <data name="SettingsCopyToClipboard" xml:space="preserve">
+    <value>クリップボードにコピー</value>
+  </data>
+  <data name="SettingsPasteFromClipboard" xml:space="preserve">
+    <value>クリップボードから貼り付け</value>
+  </data>
+  <data name="SettingsExportBttheme" xml:space="preserve">
+    <value>.bttheme をエクスポート</value>
+  </data>
+  <data name="SettingsImportBttheme" xml:space="preserve">
+    <value>.bttheme をインポート</value>
+  </data>
+  <data name="SettingsPresetCategories" xml:space="preserve">
+    <value>カテゴリ</value>
+  </data>
+  <data name="SettingsCategoryAll" xml:space="preserve">
+    <value>すべて</value>
+  </data>
+  
+  <data name="SettingsEcoMode" xml:space="preserve">
+    <value>Eco Mode</value>
+  </data>
+  <data name="SettingsEcoModeDesc" xml:space="preserve">
+    <value>ミキサーを開いている間だけ影響します。ピークメーターは 20 FPS で動作し、一部の行アニメーションは省略されます。ミキサーを閉じている間、BetterTrumpet はほとんど CPU を使用しないため、これは主にバッテリー使用時に役立ちます。</value>
+  </data>
+  <data name="SettingsEcoModeOverridden" xml:space="preserve">
+    <value>Eco Mode が有効なときは上書きされます</value>
+  </data>
+  <data name="SettingsAnimations" xml:space="preserve">
+    <value>アニメーション</value>
+  </data>
+  <data name="SettingsSmoothVolumeAnimation" xml:space="preserve">
+    <value>スムーズな音量アニメーション</value>
+  </data>
+  <data name="SettingsVolumeTickSound" xml:space="preserve">
+    <value>音量変更時のチック音</value>
+  </data>
+  <data name="SettingsVolumeTickSoundTip" xml:space="preserve">
+    <value>音量調整時に小さなティック音を再生</value>
+  </data>
+  <data name="MonkeyTickSoundUnlockedTitle" xml:space="preserve">
+    <value>モンキーモードがアンロックされました！</value>
+  </data>
+  <data name="MonkeyTickSoundUnlockedDescription" xml:space="preserve">
+    <value>隠し音量サウンドを見つけました。音量が上がるにつれてサルが変化します。</value>
+  </data>
+  <data name="SettingsUseMonkeyTickSound" xml:space="preserve">
+    <value>チック音の代わりにサルの鳴き声を使う</value>
+  </data>
+  <data name="SettingsUseMonkeyTickSoundTip" xml:space="preserve">
+    <value>音量調整時のこの秘密のサウンドを有効のままにする</value>
+  </data>
+  <data name="AboutDeveloper" xml:space="preserve">
+    <value>xammen による開発</value>
+  </data>
+  <data name="AboutFork" xml:space="preserve">
+    <value>EarTrumpet のフォークです（素晴らしい作品をありがとう！）</value>
+  </data>
+  <data name="AboutGitHub" xml:space="preserve">
+    <value>GitHub リポジトリ</value>
+  </data>
+  <data name="AboutFeedback" xml:space="preserve">
+    <value>フィードバックと提案</value>
+  </data>
+  <data name="AboutReportBug" xml:space="preserve">
+    <value>バグを報告</value>
+  </data>
+  <data name="CheckForUpdatesText" xml:space="preserve">
+    <value>更新を確認</value>
+  </data>
+  <data name="CheckingForUpdatesText" xml:space="preserve">
+    <value>更新を確認しています...</value>
+  </data>
+  <data name="UpdateAvailableText" xml:space="preserve">
+    <value>更新が利用可能です: {0}</value>
+  </data>
+  <data name="NoUpdatesAvailableText" xml:space="preserve">
+    <value>最新の状態です！</value>
+  </data>
+  <data name="SettingsAnimationSpeedLabel" xml:space="preserve">
+    <value>アニメーション速度</value>
+  </data>
+  <data name="SettingsSpeedSlow" xml:space="preserve">
+    <value>遅い</value>
+  </data>
+  <data name="SettingsSpeedFast" xml:space="preserve">
+    <value>高速</value>
+  </data>
+  <data name="SettingsPeakMeter" xml:space="preserve">
+    <value>ピークメーター</value>
+  </data>
+  <data name="SettingsRefreshRate" xml:space="preserve">
+    <value>更新頻度</value>
+  </data>
+  <data name="SettingsFpsUltraSaver" xml:space="preserve">
+    <value>超省電力</value>
+  </data>
+  <data name="SettingsFpsBatterySaver" xml:space="preserve">
+    <value>バッテリー節約</value>
+  </data>
+  <data name="SettingsFpsBalanced" xml:space="preserve">
+    <value>バランス</value>
+  </data>
+  <data name="SettingsFpsSmoothest" xml:space="preserve">
+    <value>最もスムーズ</value>
+  </data>
+  
+  <data name="SettingsScrollWheelDesc" xml:space="preserve">
+    <value>マウスホイールで音量を調整する</value>
+  </data>
+  <data name="SettingsScrollWheel" xml:space="preserve">
+    <value>スクロール ホイール</value>
+  </data>
+  <data name="SettingsScrollWheelTrayTip" xml:space="preserve">
+    <value>トレイアイコン上でマウスホイールをスクロールすると、システム音量をすばやく調整できます。</value>
+  </data>
+  <data name="SettingsScrollWheelGlobalTip" xml:space="preserve">
+    <value>修飾キーを押しながら画面のどこでもスクロールホイールで音量を調整できます。</value>
+  </data>
+  <data name="SettingsAppTooltips" xml:space="preserve">
+    <value>アイコンのツールチップ</value>
+  </data>
+  <data name="SettingsAppTooltipsDesc" xml:space="preserve">
+    <value>トレイ アイコンとアプリ アイコンにホバーしたときにツールヒントを表示または非表示にします。</value>
+  </data>
+  <data name="SettingsShowAppTooltips" xml:space="preserve">
+    <value>アイコンのツールチップを表示する</value>
+  </data>
+  <data name="SettingsVolumeScale" xml:space="preserve">
+    <value>音量スケール</value>
+  </data>
+  <data name="SettingsVolumeScaleDesc" xml:space="preserve">
+    <value>音量ステップの配分のしかた</value>
+  </data>
+  <data name="SettingsLogVolumeDesc" xml:space="preserve">
+    <value>対数スケールは人間の聴覚に合わせており、低音量では細かく、高音量では粗く調整できます。</value>
+  </data>
+  <data name="SettingsStartupDesc" xml:space="preserve">
+    <value>Windows と一緒に BetterTrumpet を起動する</value>
+  </data>
+  <data name="SettingsTrayIconDesc" xml:space="preserve">
+    <value>システムトレイアイコンの外観</value>
+  </data>
+  <data name="SettingsMediaPopupDesc" xml:space="preserve">
+    <value>トレイにホバーしたときにメディアコントロールを表示する</value>
+  </data>
+  <data name="SettingsEnableMediaPopup" xml:space="preserve">
+    <value>メディア ポップアップを有効にする</value>
+  </data>
+  <data name="SettingsInteractionDesc" xml:space="preserve">
+    <value>ホバー遅延とトリガーの動作</value>
+  </data>
+  <data name="SettingsOnlyWhenPlaying" xml:space="preserve">
+    <value>メディア再生中のみ表示</value>
+  </data>
+  <data name="SettingsShowWhenPaused" xml:space="preserve">
+    <value>メディアが一時停止中もコントロールを表示する</value>
+  </data>
+  <data name="SettingsRememberExpanded" xml:space="preserve">
+    <value>展開/折りたたみ状態を記憶</value>
+  </data>
+  <data name="SettingsVisualEffectsDesc" xml:space="preserve">
+    <value>アルバムアートのぼかしの強さ</value>
+  </data>
+  <data name="SettingsBlurNone" xml:space="preserve">
+    <value>なし</value>
+  </data>
+  <data name="SettingsBlurMax" xml:space="preserve">
+    <value>最大</value>
+  </data>
+  <data name="SettingsEcoModeEnable" xml:space="preserve">
+    <value>常に Eco Mode を使用 (20 FPS)</value>
+  </data>
+  <data name="SettingsEcoModeEnableTip" xml:space="preserve">
+    <value>ミキサーを開いている間、ピークメーターは 20 FPS で更新され、その間の CPU と GPU の使用量を抑えます。ミキサーを閉じている間は効果がありません。</value>
+  </data>
+  <data name="SettingsAutoEcoMode" xml:space="preserve">
+    <value>バッテリー使用時に自動で有効化</value>
+  </data>
+  <data name="SettingsAutoEcoModeTip" xml:space="preserve">
+    <value>バッテリー駆動時に Eco Mode を自動的に有効にして、バッテリー持続時間を延ばします。</value>
+  </data>
+  <data name="SettingsSmoothVolumeAnimationTip" xml:space="preserve">
+    <value>有効にすると、音量トラックをクリックしたときに即座にジャンプせず、目標の音量まで滑らかにアニメーションします。</value>
+  </data>
+  <data name="SettingsCurrentRefreshRate" xml:space="preserve">
+    <value>現在のリフレッシュレート: </value>
+  </data>
+  <data name="SettingsAnimationsDesc" xml:space="preserve">
+    <value>音量スライダーの遷移</value>
+  </data>
+  <data name="SettingsPeakMeterDesc" xml:space="preserve">
+    <value>オーディオレベルの表示更新</value>
+  </data>
+  <data name="SettingsPeakMeterStyle" xml:space="preserve">
+    <value>ピーク メーターのスタイル</value>
+  </data>
+  <data name="SettingsPeakMeterStyleDesc" xml:space="preserve">
+    <value>オーディオレベルメーターの見た目を選択します</value>
+  </data>
+  <data name="SettingsDynamicAlbumArt" xml:space="preserve">
+    <value>ダイナミックアルバムアートテーマ</value>
+  </data>
+  <data name="SettingsDynamicAlbumArtDesc" xml:space="preserve">
+    <value>色が現在再生中の音楽のアルバムアートに自動的に合わせられます</value>
+  </data>
+  <data name="SettingsEnableDynamicAlbumArt" xml:space="preserve">
+    <value>動的なアルバム アートの色を有効にする</value>
+  </data>
+  <data name="SettingsDynamicAlbumArtInfo" xml:space="preserve">
+    <value> 有効にすると、BetterTrumpet は数秒ごとにアルバムアートから色をサンプリングし、スライダー用の調和したパレットを生成します。</value>
+  </data>
+  <data name="SettingsColorPaletteDesc" xml:space="preserve">
+    <value>スウォッチをクリックして色を編集</value>
+  </data>
+  <data name="SettingsMyThemesDesc" xml:space="preserve">
+    <value>保存済みのカスタムカラースキーム</value>
+  </data>
+  <data name="SettingsNoSavedThemes" xml:space="preserve">
+    <value>保存されたテーマはまだありません。現在の色から作成してください。</value>
+  </data>
+  <data name="SettingsRandomizeTooltip" xml:space="preserve">
+    <value>色をランダム化</value>
+  </data>
+  <data name="SettingsProfileApply" xml:space="preserve">
+    <value>適用</value>
+  </data>
+  <data name="SettingsProfileDelete" xml:space="preserve">
+    <value>削除</value>
+  </data>
+  <data name="SettingsProfileExport" xml:space="preserve">
+    <value>エクスポート</value>
+  </data>
+  <data name="SettingsProfileImport" xml:space="preserve">
+    <value>インポート</value>
+  </data>
+  <data name="SettingsProfileSave" xml:space="preserve">
+    <value>保存</value>
+  </data>
+  <data name="SettingsStartup" xml:space="preserve">
+    <value>スタートアップ</value>
+  </data>
+  <data name="SettingsTrayIcon" xml:space="preserve">
+    <value>トレイ アイコン</value>
+  </data>
+  <data name="SettingsRunAtStartup" xml:space="preserve">
+    <value>Windows 起動時に実行する</value>
+  </data>
+  <data name="WebSettingsSearchPlaceholder" xml:space="preserve">
+    <value>設定を検索</value>
+  </data>
+  <data name="WebSettingsClassicButton" xml:space="preserve">
+    <value>クラシック設定</value>
+  </data>
+  <data name="WebSettingsLegacyNoticeTitle" xml:space="preserve">
+    <value>このページは近日公開予定です</value>
+  </data>
+  <data name="WebSettingsLegacyNoticeDescription" xml:space="preserve">
+    <value>移行期間中は、従来のインターフェイスで引き続き利用できます。</value>
+  </data>
+  <data name="WebSettingsOpenClassicPage" xml:space="preserve">
+    <value>このページを開く</value>
+  </data>
+  <data name="WebSettingsNoResults" xml:space="preserve">
+    <value>検索に一致する設定はありません。</value>
+  </data>
+  <data name="WebSettingsOpenFailed" xml:space="preserve">
+    <value>従来の設定を開けませんでした。もう一度お試しください。</value>
+  </data>
+  <data name="WebSettingsMinimize" xml:space="preserve">
+    <value>最小化</value>
+  </data>
+  <data name="WebSettingsClose" xml:space="preserve">
+    <value>閉じる</value>
+  </data>
+  <data name="WebSettingsLoadErrorTitle" xml:space="preserve">
+    <value>新しい設定を読み込めませんでした</value>
+  </data>
+  <data name="WebSettingsLoadErrorDescription" xml:space="preserve">
+    <value>WebView2 が利用できない可能性があります。再試行するか、従来の設定を使用してください。</value>
+  </data>
+  <data name="WebSettingsRetryButton" xml:space="preserve">
+    <value>再試行</value>
+  </data>
+  <data name="SettingsHiddenAppsTitle" xml:space="preserve">
+    <value>非表示のアプリ項目</value>
+  </data>
+  <data name="SettingsHiddenAppsDesc" xml:space="preserve">
+    <value>デバイスごとに不要なアプリの重複を非表示にし、いつでも復元できます。</value>
+  </data>
+  <data name="SettingsHiddenAppsSummaryFormat" xml:space="preserve">
+    <value>非表示のアプリ項目 {0} 件</value>
+  </data>
+  <data name="SettingsHiddenAppsNone" xml:space="preserve">
+    <value>非表示のアプリ項目はありません</value>
+  </data>
+  <data name="SettingsRestoreHiddenApps" xml:space="preserve">
+    <value>非表示のアプリ項目を復元</value>
+  </data>
+  <data name="SettingsHiddenAppsUnknown" xml:space="preserve">
+    <value>不明なアプリ項目</value>
+  </data>
+  <data name="HiddenAppsOnDeviceTooltip" xml:space="preserve">
+    <value>このデバイスで非表示になっているアプリ項目の数</value>
+  </data>
+  <data name="SettingsMediaPopup" xml:space="preserve">
+    <value>メディアポップアップ</value>
+  </data>
+  <data name="SettingsInteraction" xml:space="preserve">
+    <value>操作</value>
+  </data>
+  <data name="SettingsHoverDelay" xml:space="preserve">
+    <value>ホバー遅延</value>
+  </data>
+  <data name="SettingsVisualEffects" xml:space="preserve">
+    <value>視覚効果</value>
+  </data>
+  <data name="SettingsBlurRadius" xml:space="preserve">
+    <value>ぼかしの半径</value>
+  </data>
+  <data name="SettingsShowOnlyWhenPlaying" xml:space="preserve">
+    <value>再生中のみ表示</value>
+  </data>
+  <data name="SettingsExpandedByDefault" xml:space="preserve">
+    <value>既定で展開する</value>
+  </data>
+  <data name="SettingsAbsoluteVolume" xml:space="preserve">
+    <value>絶対音量</value>
+  </data>
+  <data name="SettingsAbsoluteVolumeDesc" xml:space="preserve">
+    <value>音量アップ/ダウンの直接ホットキー</value>
+  </data>
+  <data name="SettingsSwitchDevice" xml:space="preserve">
+    <value>既定のデバイスを切り替え</value>
+  </data>
+  <data name="SettingsDefaultPrefix" xml:space="preserve">
+    <value>既定: </value>
+  </data>
+  
+  <data name="SettingsSaveCurrentVolumes" xml:space="preserve">
+    <value>現在の設定を保存</value>
+  </data>
+  <data name="SettingsSaveCurrentVolumesDesc" xml:space="preserve">
+    <value>現在のデバイスとそのアプリから QuickTrumpet プリセットを作成します</value>
+  </data>
+  <data name="SettingsSavedProfiles" xml:space="preserve">
+    <value>QuickTrumpet プリセット</value>
+  </data>
+  <data name="SettingsSavedProfilesDesc" xml:space="preserve">
+    <value>BetterTrumpet、ホットキー、Raycast、または bt CLI から適用</value>
+  </data>
+  <data name="SettingsProfileDeviceCount" xml:space="preserve">
+    <value>デバイス {0} 台 | {1}</value>
+  </data>
+  <data name="QuickTrumpetAppliedTitle" xml:space="preserve">
+    <value>QuickTrumpet を適用しました</value>
+  </data>
+  <data name="QuickTrumpetAppliedMessage" xml:space="preserve">
+    <value>{0} を適用しました。アプリ {1} 個、デバイス {2} 個。</value>
+  </data>
+  <data name="SettingsQuickTrumpetConfirmation" xml:space="preserve">
+    <value>プリセット適用時に確認を表示する</value>
+  </data>
+  <data name="SettingsQuickTrumpetAllDevices" xml:space="preserve">
+    <value>このプリセットにすべてのデバイスを含める</value>
+  </data>
+  <data name="SettingsQuickTrumpetShortcut" xml:space="preserve">
+    <value>ショートカット</value>
+  </data>
+  <data name="SettingsQuickTrumpetShortcutDesc" xml:space="preserve">
+    <value>プリセットと一緒にここで管理されるため、Raycast、CLI、キーボードのワークフローをまとめて使えます。</value>
+  </data>
+  <data name="SettingsQuickTrumpetAppsOnly" xml:space="preserve">
+    <value>アプリの音量とミュート状態のみを適用する</value>
+  </data>
+  <data name="SettingsQuickTrumpetAppsOnlyDesc" xml:space="preserve">
+    <value>一致するアプリの音量のみが変更されます。デバイスの音量はそのままです。</value>
+  </data>
+  <data name="WebSettingsSave" xml:space="preserve">
+    <value>保存</value>
+  </data>
+  <data name="WebSettingsRename" xml:space="preserve">
+    <value>名前を変更</value>
+  </data>
+  <data name="WebSettingsCustomColorsTweakHint" xml:space="preserve">
+    <value>選択したプリセットがここに入ります。任意のチャンネルを調整して自分用にできます。</value>
+  </data>
+  <data name="WebSettingsEffectiveRate" xml:space="preserve">
+    <value>実効レート</value>
+  </data>
+  <data name="WebSettingsEffectiveRateHint" xml:space="preserve">
+    <value>現在の実際の描画レートです。</value>
+  </data>
+  <data name="WebSettingsQuickTrumpetEmptyHint" xml:space="preserve">
+    <value>現在のミックスを最初のプリセットとして保存しましょう。</value>
+  </data>
+  <data name="FolderVolumeRulesHeaderDesc" xml:space="preserve">
+    <value>フォルダーから起動したアプリの開始時の音量。</value>
+  </data>
+  
+  <data name="SettingsAboutSubtitle" xml:space="preserve">
+    <value>バージョン情報、テレメトリ、診断。</value>
+  </data>
+  <data name="DiagnosticsExportSuccessTitle" xml:space="preserve">
+    <value>診断レポートの準備ができました</value>
+  </data>
+  <data name="DiagnosticsExportSuccessMessage" xml:space="preserve">
+    <value>サポートバンドルを作成し、そのパスをクリップボードにコピーしました：
+
+{0}
+
+共有する前に zip を確認してください。アプリ名、デバイス名、プロセス ID、その他オーディオ環境の詳細が含まれている場合があります。</value>
+  </data>
+  <data name="DiagnosticsExportConfirmTitle" xml:space="preserve">
+    <value>診断レポートをエクスポート</value>
+  </data>
+  <data name="DiagnosticsExportConfirmMessage" xml:space="preserve">
+    <value>診断レポートには、アプリ名、デバイス名、プロセス ID、Windows オーディオ エンドポイント ID、設定の状態、最近の BetterTrumpet ログが含まれる場合があります。
+
+ユーザー フォルダーのパスは環境変数に置き換えられますが、共有する前にファイルを必ず確認してください。
+
+今すぐレポートを作成しますか?</value>
+  </data>
+  <data name="DiagnosticsExportReviewTitle" xml:space="preserve">
+    <value>診断ファイルを確認</value>
+  </data>
+  <data name="DiagnosticsExportReviewMessage" xml:space="preserve">
+    <value>診断ファイルがエクスプローラーで開いています。確認または編集してから、[OK] をクリックして zip にまとめてください。
+
+編集を続けられるようファイルを zip 化せずに残す場合は、[キャンセル] をクリックしてください。</value>
+  </data>
+  <data name="DiagnosticsExportStagingKeptMessage" xml:space="preserve">
+    <value>確認できるよう、診断ファイルは圧縮せずに残しました:
+
+{0}
+
+フォルダーのパスをクリップボードにコピーしました。</value>
+  </data>
+  <data name="CrashDialogTitle" xml:space="preserve">
+    <value>BetterTrumpet</value>
+  </data>
+  <data name="CrashDialogFatalBody" xml:space="preserve">
+    <value>BetterTrumpet で重大なエラーが発生したため、終了する必要があります。
+
+レポートはログに保存されました。
+
+詳細: {0}{1}</value>
+  </data>
+  <data name="CrashDialogNonFatalBody" xml:space="preserve">
+    <value>BetterTrumpet で問題が発生しました。
+
+アプリは続行を試みます。
+
+詳細： {0}{1}</value>
+  </data>
+  <data name="CrashDialogDiagnosticPath" xml:space="preserve">
+    <value>
+
+診断レポートを作成し、そのパスをクリップボードにコピーしました:
+{0}</value>
+  </data>
+  <data name="CrashDialogUnknownError" xml:space="preserve">
+    <value>不明なエラー</value>
+  </data>
+  <data name="DiagnosticsExportFailedTitle" xml:space="preserve">
+    <value>診断のエクスポートに失敗しました</value>
+  </data>
+  <data name="DiagnosticsExportFailedMessage" xml:space="preserve">
+    <value>BetterTrumpet は診断レポートを作成できませんでした。
+
+詳細： {0}</value>
+  </data>
+  <data name="SettingsUpdates" xml:space="preserve">
+    <value>更新</value>
+  </data>
+  <data name="SettingsUpdatesDesc" xml:space="preserve">
+    <value>新しいバージョンの通知</value>
+  </data>
+  <data name="SettingsNotifyFor" xml:space="preserve">
+    <value>通知対象:</value>
+  </data>
+  <data name="SettingsUpdateChannelAll" xml:space="preserve">
+    <value>すべて</value>
+  </data>
+  <data name="SettingsUpdateChannelAllSub" xml:space="preserve">
+    <value>Patch+</value>
+  </data>
+  <data name="SettingsUpdateChannelMinor" xml:space="preserve">
+    <value>マイナー以上</value>
+  </data>
+  <data name="SettingsUpdateChannelMinorSub" xml:space="preserve">
+    <value>マイナー+</value>
+  </data>
+  <data name="SettingsUpdateChannelMajor" xml:space="preserve">
+    <value>メジャー</value>
+  </data>
+  <data name="SettingsUpdateChannelMajorSub" xml:space="preserve">
+    <value>メジャー</value>
+  </data>
+  <data name="SettingsUpdateChannelNone" xml:space="preserve">
+    <value>なし</value>
+  </data>
+  <data name="SettingsUpdateChannelNoneSub" xml:space="preserve">
+    <value>オフ</value>
+  </data>
+  <data name="SettingsCheckUpdate" xml:space="preserve">
+    <value>確認</value>
+  </data>
+  <data name="SettingsInstallUpdate" xml:space="preserve">
+    <value>更新をインストール</value>
+  </data>
+  <data name="SettingsTelemetryDesc" xml:space="preserve">
+    <value>起動ごとに 1 回、ランダムなインストール ID、アプリのバージョン、Windows のバージョン、時刻を bettertrumpet.com に送信します。それ以外は送信されません。</value>
+  </data>
+  <data name="SettingsTelemetryEnabled" xml:space="preserve">
+    <value>有効</value>
+  </data>
+  <data name="SettingsTelemetryDisabled" xml:space="preserve">
+    <value>無効</value>
+  </data>
+  <data name="SettingsUpdateChannelAllDesc" xml:space="preserve">
+    <value>すべての更新</value>
+  </data>
+  <data name="SettingsUpdateChannelMinorMajorDesc" xml:space="preserve">
+    <value>マイナーとメジャー</value>
+  </data>
+  <data name="SettingsUpdateChannelMajorOnlyDesc" xml:space="preserve">
+    <value>メジャーのみ</value>
+  </data>
+  <data name="SettingsUpdateChannelNoneDesc" xml:space="preserve">
+    <value>更新通知なし</value>
+  </data>
+  <data name="SettingsUpdateChannelAllDetail" xml:space="preserve">
+    <value>パッチ、マイナー、メジャー (例: 3.0.0 → 3.0.1)</value>
+  </data>
+  <data name="SettingsUpdateChannelMinorMajorDetail" xml:space="preserve">
+    <value>マイナーとメジャーのみ (例: 3.0 → 3.1)</value>
+  </data>
+  <data name="SettingsUpdateChannelMajorOnlyDetail" xml:space="preserve">
+    <value>メジャーのみ（例: 3 → 4）</value>
+  </data>
+  <data name="SettingsUpdateChannelNoneDetail" xml:space="preserve">
+    <value>更新通知なし</value>
+  </data>
+  <data name="SettingsUpdateStatusDownloading" xml:space="preserve">
+    <value>ダウンロードしています...</value>
+  </data>
+  <data name="SettingsUpdateStatusChecking" xml:space="preserve">
+    <value>確認しています...</value>
+  </data>
+  <data name="SettingsUpdateStatusAvailable" xml:space="preserve">
+    <value>v{0} が利用可能</value>
+  </data>
+  <data name="SettingsUpdateStatusUpToDate" xml:space="preserve">
+    <value>最新です</value>
+  </data>
+  <data name="SettingsExportImport" xml:space="preserve">
+    <value>エクスポートとインポート</value>
+  </data>
+  <data name="SettingsExportImportDesc" xml:space="preserve">
+    <value>すべての設定をバックアップまたは復元</value>
+  </data>
+  <data name="SettingsExportSettings" xml:space="preserve">
+    <value>設定をエクスポート</value>
+  </data>
+  <data name="SettingsImportSettings" xml:space="preserve">
+    <value>設定をインポート</value>
+  </data>
+  <data name="SettingsImportSuccess" xml:space="preserve">
+    <value>設定を正常にインポートしました。一部の変更は BetterTrumpet の再起動が必要な場合があります。</value>
+  </data>
+  <data name="SettingsImportTitle" xml:space="preserve">
+    <value>インポート完了</value>
+  </data>
+  
+  <data name="SettingsResetConfirm" xml:space="preserve">
+    <value>すべての色を Windows の既定値にリセットしますか？</value>
+  </data>
+  <data name="SettingsResetTitle" xml:space="preserve">
+    <value>テーマをリセット</value>
+  </data>
+  <data name="SettingsDeleteConfirm" xml:space="preserve">
+    <value>"{0}" を削除しますか?</value>
+  </data>
+  <data name="SettingsDeleteTitle" xml:space="preserve">
+    <value>テーマを削除</value>
+  </data>
+  <data name="SettingsThemeCopied" xml:space="preserve">
+    <value>テーマをクリップボードにコピーしました</value>
+  </data>
+  
+  <data name="OnboardingWelcomeTo" xml:space="preserve">
+    <value>ようこそ</value>
+  </data>
+  <data name="OnboardingWindowTitle" xml:space="preserve">
+    <value>BetterTrumpet セットアップ</value>
+  </data>
+  <data name="OnboardingStepFormat" xml:space="preserve">
+    <value>ステップ {0} / {1}</value>
+  </data>
+  <data name="OnboardingIntroTitle" xml:space="preserve">
+    <value>ミキサーを一度設定しましょう。</value>
+  </data>
+  <data name="OnboardingIntroDesc" xml:space="preserve">
+    <value>BetterTrumpet はタスクバーに常駐し、アプリ、デバイス、テーマ、復旧設定をすばやく操作できます。</value>
+  </data>
+  <data name="OnboardingIntroMixerTitle" xml:space="preserve">
+    <value>設定を開かずにアプリをミックス</value>
+  </data>
+  <data name="OnboardingIntroMixerDesc" xml:space="preserve">
+    <value>アプリごとの音量と出力コントロールをワンクリックで利用できます。</value>
+  </data>
+  <data name="OnboardingIntroTrayTitle" xml:space="preserve">
+    <value>トレイアイコンにアクセスしやすくする</value>
+  </data>
+  <data name="OnboardingIntroTrayDesc" xml:space="preserve">
+    <value>最後の手順では、BetterTrumpet をシステムアイコンの横に固定する方法を紹介します。</value>
+  </data>
+  <data name="OnboardingSubtitleWelcome" xml:space="preserve">
+    <value>サウンドを完全にコントロールしましょう。</value>
+  </data>
+  <data name="OnboardingSetupSummaryTitle" xml:space="preserve">
+    <value>このセットアップで行うこと</value>
+  </data>
+  <data name="OnboardingSetupSummaryDesc" xml:space="preserve">
+    <value>デバイスを選び、アプリの見た目を選択して、希望するプライバシーと起動の設定を確定します。</value>
+  </data>
+  <data name="OnboardingAudioOutput" xml:space="preserve">
+    <value>オーディオ出力</value>
+  </data>
+  <data name="OnboardingSubtitleAudio" xml:space="preserve">
+    <value>オーディオの出力先を選択してください。</value>
+  </data>
+  <data name="OnboardingAppearance" xml:space="preserve">
+    <value>外観</value>
+  </data>
+  <data name="OnboardingSubtitleAppearance" xml:space="preserve">
+    <value>スタイルを選択してください。</value>
+  </data>
+  <data name="OnboardingPrivacy" xml:space="preserve">
+    <value>プライバシー</value>
+  </data>
+  <data name="OnboardingSubtitlePrivacy" xml:space="preserve">
+    <value>BetterTrumpet が起動ごとに匿名の ping を1回送信するか選択してください。</value>
+  </data>
+  <data name="OnboardingTelemetryValueTitle" xml:space="preserve">
+    <value>アクティブなインストール数の把握にご協力ください</value>
+  </data>
+  <data name="OnboardingTelemetryValueDesc" xml:space="preserve">
+    <value>起動のたびに、ランダムなインストール ID、アプリのバージョン、Windows のバージョンが送信されます。クラッシュデータや個人データは送信されません。</value>
+  </data>
+  <data name="OnboardingTelemetryConfirmTitle" xml:space="preserve">
+    <value>使用状況の ping をオフにしますか？</value>
+  </data>
+  <data name="OnboardingTelemetryConfirmDesc" xml:space="preserve">
+    <value>この ping は各バージョンの利用者数を知るためだけに使われます。設定 &gt; プライバシー で再度有効にできます。</value>
+  </data>
+  <data name="OnboardingTelemetryKeepEnabled" xml:space="preserve">
+    <value>有効のままにする</value>
+  </data>
+  <data name="OnboardingTelemetryDisableAnyway" xml:space="preserve">
+    <value>それでも無効にする</value>
+  </data>
+  <data name="OnboardingAutoUpdates" xml:space="preserve">
+    <value>自動更新</value>
+  </data>
+  <data name="OnboardingUpdateAll" xml:space="preserve">
+    <value>すべて</value>
+  </data>
+  <data name="OnboardingUpdateRecommended" xml:space="preserve">
+    <value>推奨</value>
+  </data>
+  <data name="OnboardingUpdateMinor" xml:space="preserve">
+    <value>マイナー</value>
+  </data>
+  <data name="OnboardingUpdateNone" xml:space="preserve">
+    <value>なし</value>
+  </data>
+  <data name="OnboardingLaunchAtStartup" xml:space="preserve">
+    <value>スタートアップ時に起動</value>
+  </data>
+  <data name="OnboardingLaunchAtStartupDesc" xml:space="preserve">
+    <value>Windows と一緒に起動します</value>
+  </data>
+  <data name="OnboardingAllReady" xml:space="preserve">
+    <value>準備完了</value>
+  </data>
+  <data name="OnboardingAllReadyDesc" xml:space="preserve">
+    <value>タスクバーのアイコンをクリックしてオーディオをミックスしましょう。</value>
+  </data>
+  <data name="OnboardingDeviceConfigured" xml:space="preserve">
+    <value>オーディオデバイスを設定しました</value>
+  </data>
+  <data name="OnboardingAppearanceChosen" xml:space="preserve">
+    <value>外観を選択しました</value>
+  </data>
+  <data name="OnboardingPrivacyConfigured" xml:space="preserve">
+    <value>プライバシーを設定しました</value>
+  </data>
+  <data name="OnboardingPinTitle" xml:space="preserve">
+    <value>BetterTrumpet を固定</value>
+  </data>
+  <data name="OnboardingPinDesc" xml:space="preserve">
+    <value>BetterTrumpet アイコンを非表示メニューからタスクバーにドラッグすると、ワンクリックでアクセスできます。</value>
+  </data>
+  <data name="OnboardingNoDevices" xml:space="preserve">
+    <value>オーディオ デバイスが検出されませんでした。</value>
+  </data>
+  <data name="OnboardingSystemTheme" xml:space="preserve">
+    <value>システム</value>
+  </data>
+  <data name="OnboardingSystemThemeDesc" xml:space="preserve">
+    <value>Windows に従い、アプリの見た目を控えめに保ちます。</value>
+  </data>
+  <data name="OnboardingCustomTheme" xml:space="preserve">
+    <value>カスタム</value>
+  </data>
+  <data name="OnboardingCustomThemeDesc" xml:space="preserve">
+    <value>BetterTrumpet のパレットを使用して、スライダーとメーターをより強く表示します。</value>
+  </data>
+  <data name="OnboardingCustomThemeNote" xml:space="preserve">
+    <value>BetterTrumpet の色を使用する</value>
+  </data>
+  <data name="OnboardingRecommendedBadge" xml:space="preserve">
+    <value>おすすめ</value>
+  </data>
+  <data name="OnboardingSetupReadyDesc" xml:space="preserve">
+    <value>セットアップの選択が適用されました。</value>
+  </data>
+  <data name="OnboardingTrayAccessDesc" xml:space="preserve">
+    <value>トレイ アイコンからアプリとデバイスのコントロールをワンクリックで利用できます。</value>
+  </data>
+  <data name="OnboardingSkip" xml:space="preserve">
+    <value>スキップ</value>
+  </data>
+  <data name="OnboardingBack" xml:space="preserve">
+    <value>戻る</value>
+  </data>
+  <data name="OnboardingContinue" xml:space="preserve">
+    <value>続行</value>
+  </data>
+  <data name="OnboardingDone" xml:space="preserve">
+    <value>完了!</value>
+  </data>
+  <data name="UpdateTextInstalling" xml:space="preserve">
+    <value>更新をインストールしています...</value>
+  </data>
+  <data name="UpdateTextDownloading" xml:space="preserve">
+    <value>更新をダウンロード中...</value>
+  </data>
+  <data name="UpdateTextAvailable" xml:space="preserve">
+    <value>更新があります: v{0}</value>
+  </data>
+  <data name="UpdateTextUpToDate" xml:space="preserve">
+    <value>最新です</value>
+  </data>
+  <data name="UpdateTextNeverChecked" xml:space="preserve">
+    <value>未確認</value>
+  </data>
+  <data name="UpdateTextLastChecked" xml:space="preserve">
+    <value>最終確認： {0}</value>
+  </data>
+  <data name="UpdateContextMenu" xml:space="preserve">
+    <value>更新 (v{0})</value>
+  </data>
+  <data name="ChangelogTitle" xml:space="preserve">
+    <value>BetterTrumpet は最新です</value>
+  </data>
+  <data name="ChangelogSubtitle" xml:space="preserve">
+    <value>バージョン {0} がインストールされました。</value>
+  </data>
+  <data name="ChangelogViewReleaseNotes" xml:space="preserve">
+    <value>新機能を見る</value>
+  </data>
+  <data name="ChangelogContinue" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="PresetCategoryAll" xml:space="preserve">
+    <value>すべて</value>
+  </data>
+  <data name="PresetCategoryMinimal" xml:space="preserve">
+    <value>ミニマル</value>
+  </data>
+  <data name="PresetCategoryBrands" xml:space="preserve">
+    <value>ブランド</value>
+  </data>
+  <data name="PresetCategoryRetro" xml:space="preserve">
+    <value>レトロ</value>
+  </data>
+  <data name="PresetCategoryAtmosphere" xml:space="preserve">
+    <value>雰囲気</value>
+  </data>
+  <data name="PresetCategoryDeveloper" xml:space="preserve">
+    <value>開発者</value>
+  </data>
+  <data name="PresetCategoryNature" xml:space="preserve">
+    <value>自然</value>
+  </data>
+  <data name="PresetCategoryAccessibility" xml:space="preserve">
+    <value>アクセシビリティ</value>
+  </data>
+  <data name="ColorLabelThumb" xml:space="preserve">
+    <value>つまみ</value>
+  </data>
+  <data name="ColorLabelFill" xml:space="preserve">
+    <value>塗りつぶし</value>
+  </data>
+  <data name="ColorLabelTrackBg" xml:space="preserve">
+    <value>トラック背景</value>
+  </data>
+  <data name="ColorLabelPeakMeter" xml:space="preserve">
+    <value>ピークメーター</value>
+  </data>
+  <data name="ColorLabelWindowBg" xml:space="preserve">
+    <value>ウィンドウ背景</value>
+  </data>
+  <data name="ColorLabelText" xml:space="preserve">
+    <value>テキスト</value>
+  </data>
+  <data name="ColorLabelGlow" xml:space="preserve">
+    <value>グロー</value>
+  </data>
+  <data name="ColorLabelPreview" xml:space="preserve">
+    <value>プレビュー</value>
+  </data>
+  <data name="SettingsRememberAppVolumes" xml:space="preserve">
+    <value>アプリの音量を記憶</value>
+  </data>
+  <data name="SettingsRememberAppVolumesDesc" xml:space="preserve">
+    <value>アプリケーションの再起動時に音量レベルを自動的に復元します</value>
+  </data>
+  <data name="SettingsRememberAppVolumesEnable" xml:space="preserve">
+    <value>アプリケーションごとに音量レベルを記憶</value>
+  </data>
+  <data name="SettingsClearSavedVolumes" xml:space="preserve">
+    <value>保存済みの音量を消去</value>
+  </data>
+  <data name="SettingsSavedVolumesCount" xml:space="preserve">
+    <value>保存された音量:</value>
+  </data>
+  <data name="SettingsExperimentalBadge" xml:space="preserve">
+    <value>実験的</value>
+  </data>
+  <data name="PeakMeterStyleClassic" xml:space="preserve">
+    <value>クラシック</value>
+  </data>
+  <data name="PeakMeterStyleDotted" xml:space="preserve">
+    <value>ドット</value>
+  </data>
+  <data name="PeakMeterStyleBlocks" xml:space="preserve">
+    <value>ブロック</value>
+  </data>
+  <data name="PeakMeterStyleBars" xml:space="preserve">
+    <value>バー</value>
+  </data>
+  <data name="PeakMeterStyleWave" xml:space="preserve">
+    <value>ウェーブ</value>
+  </data>
+  <data name="SettingsProfileDeviceCountFormat" xml:space="preserve">
+    <value>{0} 台のデバイス | {1}</value>
+  </data>
+  <data name="SettingsMoreOptions" xml:space="preserve">
+    <value>その他のオプション</value>
+  </data>
+  <data name="WebSettingsCategoryEssentials" xml:space="preserve">
+    <value>基本</value>
+  </data>
+  <data name="WebSettingsCategoryAudio" xml:space="preserve">
+    <value>オーディオ</value>
+  </data>
+  <data name="WebSettingsCategoryExperience" xml:space="preserve">
+    <value>体験</value>
+  </data>
+  <data name="WebSettingsHiddenDevices" xml:space="preserve">
+    <value>非表示のデバイス</value>
+  </data>
+  <data name="WebSettingsRecordShortcut" xml:space="preserve">
+    <value>ショートカットを記録</value>
+  </data>
+  <data name="WebSettingsClearShortcut" xml:space="preserve">
+    <value>ショートカットをクリア</value>
+  </data>
+  <data name="WebSettingsDeviceShortcuts" xml:space="preserve">
+    <value>デバイスのショートカット</value>
+  </data>
+  <data name="WebSettingsDeviceShortcutDesc" xml:space="preserve">
+    <value>このデバイスに切り替え</value>
+  </data>
+  <data name="WebSettingsDeviceShortcutsDesc" xml:space="preserve">
+    <value>1 つのショートカットで既定の再生デバイスを切り替えます。</value>
+  </data>
+  <data name="WebSettingsDefaultDeviceBadge" xml:space="preserve">
+    <value>既定</value>
+  </data>
+  <data name="WebSettingsRestoreButton" xml:space="preserve">
+    <value>復元</value>
+  </data>
+  <data name="WebSettingsNavigation" xml:space="preserve">
+    <value>設定</value>
+  </data>
+  <data name="WebSettingsCollapseSidebar" xml:space="preserve">
+    <value>サイドバーを折りたたむ</value>
+  </data>
+  <data name="WebSettingsExpandSidebar" xml:space="preserve">
+    <value>サイドバーを展開</value>
+  </data>
+  <data name="WebSettingsCloseNavigation" xml:space="preserve">
+    <value>ナビゲーションを閉じる</value>
+  </data>
+  <data name="WebSettingsOpenNavigation" xml:space="preserve">
+    <value>ナビゲーションを開く</value>
+  </data>
+  <data name="WebSettingsLoading" xml:space="preserve">
+    <value>設定を読み込んでいます</value>
+  </data>
+  <data name="WebSettingsPressShortcut" xml:space="preserve">
+    <value>キーを押してください · Esc でクリア</value>
+  </data>
+  <data name="WebSettingsEcoActive" xml:space="preserve">
+    <value>Eco</value>
+  </data>
+  <data name="WebSettingsProfileSelected" xml:space="preserve">
+    <value>選択済み</value>
+  </data>
+  <data name="ShortcutsPageSubtitle" xml:space="preserve">
+    <value>オーディオをすばやく操作するためのグローバルホットキーを割り当てます。</value>
+  </data>
+  <data name="WebSettingsEmpty" xml:space="preserve">
+    <value>まだ何も設定されていません。</value>
+  </data>
+  <data name="WebSettingsSeconds" xml:space="preserve">
+    <value>秒</value>
+  </data>
+  <data name="AutoUpdateCheckboxText" xml:space="preserve">
+    <value>更新を自動的に確認</value>
+  </data>
+  <data name="SettingsDeviceChangeNotify" xml:space="preserve">
+    <value>デバイスの変更</value>
+  </data>
+  <data name="SettingsDeviceChangeNotifyDesc" xml:space="preserve">
+    <value>既定の再生デバイスが切り替わったときにトースト通知</value>
+  </data>
+  <data name="SettingsNotifyOnDeviceChange" xml:space="preserve">
+    <value>既定のデバイスが変更されたときに通知を表示する</value>
+  </data>
+  <data name="DefaultDeviceChangedNotificationTitle" xml:space="preserve">
+    <value>再生デバイス</value>
+  </data>
+  <data name="SettingsFocusLostVolume" xml:space="preserve">
+    <value>フォーカス喪失</value>
+  </data>
+  <data name="SettingsFocusLostVolumeDesc" xml:space="preserve">
+    <value>別のウィンドウが前面にあるときにアプリをミュートまたは音量を下げる</value>
+  </data>
+  <data name="SettingsUseFocusLostVolume" xml:space="preserve">
+    <value>フォーカスを失ったアプリの音量を下げる</value>
+  </data>
+  <data name="SettingsFocusLostAttenuate" xml:space="preserve">
+    <value>バックグラウンド音量 (0% でミュート)</value>
+  </data>
+  <data name="SettingsFocusLostAttenuateHint" xml:space="preserve">
+    <value>ロックおよびミュート維持のルールはそのままです。アプリに再びフォーカスすると、元の音量に戻ります。</value>
+  </data>
+  <data name="SettingsFocusLostFade" xml:space="preserve">
+    <value>フェード時間</value>
+  </data>
+  <data name="SettingsFocusLostFadeHint" xml:space="preserve">
+    <value>0 ms は即時です。元の音量に戻すときも同じ時間が使われます。</value>
+  </data>
+  <data name="SettingsFocusLostScope" xml:space="preserve">
+    <value>対象のアプリ</value>
+  </data>
+  <data name="SettingsFocusLostAllApps" xml:space="preserve">
+    <value>すべてのアプリケーション</value>
+  </data>
+  <data name="SettingsFocusLostSelectedApps" xml:space="preserve">
+    <value>アプリルールで選択したアプリケーションのみ</value>
+  </data>
+  <data name="SettingsFocusLostSelectedHint" xml:space="preserve">
+    <value>アプリルールの [フォーカス喪失] チェックボックス、またはアプリのフライアウトメニューを使って、アプリケーションを選択してください。</value>
+  </data>
+  <data name="AppRulesFocusLostColumnText" xml:space="preserve">
+    <value>フォーカス喪失時</value>
+  </data>
+  <data name="FocusLostAppButtonText" xml:space="preserve">
+    <value>フォーカス喪失時の動作</value>
+  </data>
+  <data name="FocusLostAppMenuText" xml:space="preserve">
+    <value>フォーカスを失ったときにこのアプリを含める</value>
+  </data>
+  <data name="FocusLostAppMenuDisableText" xml:space="preserve">
+    <value>フォーカスを失ったときにこのアプリを除外する</value>
+  </data>
+  <data name="WebSettingsPresetName" xml:space="preserve">
+    <value>プリセット名</value>
+  </data>
+  <data name="WebSettingsThemeName" xml:space="preserve">
+    <value>テーマ名</value>
+  </data>
+  <data name="WebSettingsAppearanceDesc" xml:space="preserve">
+    <value>調和の取れたパレットを選んでから、下で微調整してください。</value>
+  </data>
+  <data name="WebSettingsDiagnostics" xml:space="preserve">
+    <value>診断</value>
+  </data>
+  <data name="WebSettingsExportDiagnostics" xml:space="preserve">
+    <value>診断をエクスポート</value>
+  </data>
+  <data name="WebSettingsDiagnosticsDesc" xml:space="preserve">
+    <value>バグレポートに添付するサポートバンドル（ログとアプリの状態）を作成します。自動的に送信されるものはありません。</value>
+  </data>
+  <data name="WebSettingsRestoreAllDevices" xml:space="preserve">
+    <value>すべてのデバイスを復元</value>
+  </data>
+  <data name="WebSettingsShowDeviceSwitchNotification" xml:space="preserve">
+    <value>デバイスを切り替えたときに通知を表示する</value>
+  </data>
+  <data name="WebSettingsShowDeviceSwitchNotificationDesc" xml:space="preserve">
+    <value>デバイス ショートカットで既定のデバイスを切り替えたときにトーストを表示します。</value>
+  </data>
+  <data name="WebSettingsPeakStyleClassic" xml:space="preserve">
+    <value>クラシック</value>
+  </data>
+  <data name="WebSettingsPeakStyleDotted" xml:space="preserve">
+    <value>ドット</value>
+  </data>
+  <data name="WebSettingsPeakStyleBlocks" xml:space="preserve">
+    <value>ブロック</value>
+  </data>
+  <data name="WebSettingsPeakStyleBars" xml:space="preserve">
+    <value>バー</value>
+  </data>
+  <data name="WebSettingsPeakStyleWave" xml:space="preserve">
+    <value>ウェーブ</value>
+  </data>
+  <data name="WebSettingsSecondsShort" xml:space="preserve">
+    <value>秒</value>
+  </data>
+  <data name="WebSettingsHealthMemory" xml:space="preserve">
+    <value>メモリ</value>
+  </data>
+  <data name="WebSettingsHealthPeak" xml:space="preserve">
+    <value>ピーク</value>
+  </data>
+  <data name="WebSettingsHealthUser" xml:space="preserve">
+    <value>ウィンドウオブジェクト (USER)</value>
+  </data>
+  <data name="WebSettingsHealthGdi" xml:space="preserve">
+    <value>グラフィックスオブジェクト (GDI)</value>
+  </data>
+  <data name="WebSettingsHealthHint" xml:space="preserve">
+    <value>リークの検出に使う Windows リソースカウンターです。グラフィックス (GDI) オブジェクトとウィンドウ (USER) オブジェクトは時間の経過とともにほぼ安定しているはずです。ピークは起動以来の最大値です。</value>
+  </data>
+  <data name="WebSettingsHealthThreads" xml:space="preserve">
+    <value>スレッド</value>
+  </data>
+  <data name="WebSettingsHealthUptime" xml:space="preserve">
+    <value>稼働時間</value>
+  </data>
+  <data name="WebSettingsHealthUnavailable" xml:space="preserve">
+    <value>正常性データを利用できません</value>
+  </data>
+  <data name="WebSettingsShortcutsGlobal" xml:space="preserve">
+    <value>グローバルショートカット</value>
+  </data>
+  <data name="WebSettingsUpdatesSection" xml:space="preserve">
+    <value>更新の確認</value>
+  </data>
+  <data name="WebSettingsMediaPopupSection" xml:space="preserve">
+    <value>表示</value>
+  </data>
+  <data name="WebSettingsPrivacySection" xml:space="preserve">
+    <value>匿名の使用状況 ping</value>
+  </data>
+  <data name="WebSettingsPrivacySectionDesc" xml:space="preserve">
+    <value>BetterTrumpet が送信してよいもの。</value>
+  </data>
+  <data name="WebSettingsPrivacyPageSubtitle" xml:space="preserve">
+    <value>匿名の使用状況 ping と設定のバックアップ。</value>
+  </data>
+  <data name="WebSettingsHotkeyFlyoutDesc" xml:space="preserve">
+    <value>どこからでも音量フライアウトを表示します。</value>
+  </data>
+  <data name="WebSettingsHotkeyMixerDesc" xml:space="preserve">
+    <value>音量ミキサー全体を開きます。</value>
+  </data>
+  <data name="WebSettingsHotkeySettingsDesc" xml:space="preserve">
+    <value>この設定ウィンドウを開きます。</value>
+  </data>
+  <data name="WebSettingsHotkeyVolumeUpDesc" xml:space="preserve">
+    <value>すべての再生デバイスの音量を上げます。</value>
+  </data>
+  <data name="WebSettingsHotkeyVolumeDownDesc" xml:space="preserve">
+    <value>すべての再生デバイスの音量を下げます。</value>
+  </data>
+  <data name="WebSettingsHotkeySwitchDeviceDesc" xml:space="preserve">
+    <value>次の再生デバイスに切り替えます。</value>
+  </data>
+  <data name="WebSettingsCustomTheme" xml:space="preserve">
+    <value>カスタム</value>
+  </data>
+  <data name="WebSettingsConfirmDelete" xml:space="preserve">
+    <value>確認しますか?</value>
+  </data>
+  <data name="WebSettingsConfirmClearAll" xml:space="preserve">
+    <value>すべてのルールをクリアしますか？</value>
+  </data>
+  <data name="WebSettingsCancel" xml:space="preserve">
+    <value>キャンセル</value>
+  </data>
+  <data name="WebSettingsSaved" xml:space="preserve">
+    <value>保存しました</value>
+  </data>
+  <data name="WebSettingsApplied" xml:space="preserve">
+    <value>適用済み</value>
+  </data>
+  <data name="WebSettingsHexColor" xml:space="preserve">
+    <value>16 進数カラー</value>
+  </data>
+  <data name="WebSettingsPreview" xml:space="preserve">
+    <value>プレビュー</value>
+  </data>
+  <data name="WebSettingsAppHealth" xml:space="preserve">
+    <value>アプリの正常性</value>
+  </data>
+  <data name="WebSettingsSearchShortcut" xml:space="preserve">
+    <value>検索</value>
+  </data>
+  <data name="WebSettingsDisabledByEco" xml:space="preserve">
+    <value>Eco Mode により上書きされています</value>
+  </data>
+  <data name="WebSettingsRequiresSmoothAnimation" xml:space="preserve">
+    <value>スムーズな音量アニメーションが必要です</value>
+  </data>
+  <data name="WebSettingsRequiresAutoCheck" xml:space="preserve">
+    <value>自動確認が必要です</value>
+  </data>
+  <data name="QuickTrumpetToastTitleFormat" xml:space="preserve">
+    <value>「{0}」を適用しました</value>
+  </data>
+  <data name="QuickTrumpetSummaryEmpty" xml:space="preserve">
+    <value>空のプリセット</value>
+  </data>
+  <data name="QuickTrumpetSummaryNothing" xml:space="preserve">
+    <value>変更なし</value>
+  </data>
+  <data name="QuickTrumpetSummaryMissingFormat" xml:space="preserve">
+    <value>未接続: {0}</value>
+  </data>
+  <data name="QuickTrumpetSummaryDeviceOne" xml:space="preserve">
+    <value>デバイス 1 台</value>
+  </data>
+  <data name="QuickTrumpetSummaryDevicesFormat" xml:space="preserve">
+    <value>{0} 台のデバイス</value>
+  </data>
+  <data name="QuickTrumpetSummaryAppOne" xml:space="preserve">
+    <value>アプリ 1 個</value>
+  </data>
+  <data name="QuickTrumpetSummaryAppsFormat" xml:space="preserve">
+    <value>{0} 個のアプリ</value>
+  </data>
+  <data name="QuickTrumpetSummaryPlaybackFormat" xml:space="preserve">
+    <value>出力 → {0}</value>
+  </data>
+  <data name="QuickTrumpetSummaryPlaybackCommsFormat" xml:space="preserve">
+    <value>通話出力 → {0}</value>
+  </data>
+  <data name="QuickTrumpetSummaryRecordingFormat" xml:space="preserve">
+    <value>マイク → {0}</value>
+  </data>
+  <data name="QuickTrumpetSummaryRecordingCommsFormat" xml:space="preserve">
+    <value>通話用マイク → {0}</value>
+  </data>
+  <data name="QuickTrumpetRolePlayback" xml:space="preserve">
+    <value>出力</value>
+  </data>
+  <data name="QuickTrumpetRolePlaybackComms" xml:space="preserve">
+    <value>通話出力</value>
+  </data>
+  <data name="QuickTrumpetRoleRecording" xml:space="preserve">
+    <value>マイクロフォン</value>
+  </data>
+  <data name="QuickTrumpetRoleRecordingComms" xml:space="preserve">
+    <value>通話用マイク</value>
+  </data>
+  <data name="SettingsQuickTrumpetNextHotkey" xml:space="preserve">
+    <value>次のプリセット</value>
+  </data>
+  <data name="SettingsQuickTrumpetPreviousHotkey" xml:space="preserve">
+    <value>前のプリセット</value>
+  </data>
+  <data name="WebSettingsHotkeyNextPresetDesc" xml:space="preserve">
+    <value>次の QuickTrumpet プリセットを適用し、最後まで行くと最初に戻ります。</value>
+  </data>
+  <data name="WebSettingsHotkeyPreviousPresetDesc" xml:space="preserve">
+    <value>前の QuickTrumpet プリセットを適用します。末尾では先頭に戻ります。</value>
+  </data>
+  <data name="WebSettingsQtPresetsDesc" xml:space="preserve">
+    <value>プリセットでは、既定の出力とマイクの切り替え、デバイス音量の設定、アプリ音量の設定を、任意に組み合わせて行えます。ここから、ショートカット、または bt CLI で適用できます。</value>
+  </data>
+  <data name="WebSettingsQtNewPreset" xml:space="preserve">
+    <value>新しいプリセット</value>
+  </data>
+  <data name="WebSettingsQtNewPresetDesc" xml:space="preserve">
+    <value>下でチェックした項目を、現在の状態のまま保存します。</value>
+  </data>
+  <data name="WebSettingsQtWhatToSave" xml:space="preserve">
+    <value>このプリセットに保存するもの</value>
+  </data>
+  <data name="WebSettingsQtNothingSelected" xml:space="preserve">
+    <value>保存するには、少なくとも 1 つチェックしてください。</value>
+  </data>
+  <data name="WebSettingsQtIncludeDefaults" xml:space="preserve">
+    <value>既定のデバイス</value>
+  </data>
+  <data name="WebSettingsQtIncludeDefaultsDesc" xml:space="preserve">
+    <value>Windows が使用する出力とマイクを切り替えます。例：スピーカー + デスクマイク、またはヘッドセット + ヘッドセットマイク。</value>
+  </data>
+  <data name="WebSettingsQtIncludeDevices" xml:space="preserve">
+    <value>デバイスの音量</value>
+  </data>
+  <data name="WebSettingsQtIncludeDevicesDesc" xml:space="preserve">
+    <value>チェックした出力デバイスの音量とミュート。</value>
+  </data>
+  <data name="WebSettingsQtIncludeApps" xml:space="preserve">
+    <value>アプリの音量</value>
+  </data>
+  <data name="WebSettingsQtIncludeAppsDesc" xml:space="preserve">
+    <value>ミキサー内の各アプリの音量とミュート。</value>
+  </data>
+  <data name="WebSettingsQtAppsOpenFormat" xml:space="preserve">
+    <value>現在 {0} 個のアプリが開いています</value>
+  </data>
+  <data name="WebSettingsQtDevicesCheckedFormat" xml:space="preserve">
+    <value>{1} 件中 {0} 件をチェック済み</value>
+  </data>
+  <data name="WebSettingsQtChoose" xml:space="preserve">
+    <value>選択</value>
+  </data>
+  <data name="WebSettingsQtDontChange" xml:space="preserve">
+    <value>変更しない</value>
+  </data>
+  <data name="WebSettingsQtNotConnected" xml:space="preserve">
+    <value>未接続</value>
+  </data>
+  <data name="WebSettingsQtNoDevice" xml:space="preserve">
+    <value>利用できるものがありません</value>
+  </data>
+  <data name="WebSettingsQtRouteApps" xml:space="preserve">
+    <value>アプリを元のデバイスに戻す</value>
+  </data>
+  <data name="WebSettingsQtRouteAppsDesc" xml:space="preserve">
+    <value>各アプリを保存時に再生していた出力に固定するため、既定デバイスの切り替えに追従しません。</value>
+  </data>
+  <data name="WebSettingsQtUpdateFromCurrent" xml:space="preserve">
+    <value>現在のミックスで更新</value>
+  </data>
+  <data name="WebSettingsQtUpdateFromCurrentDesc" xml:space="preserve">
+    <value>このプリセットに含まれる項目について、現在の音量と既定値を再読み込みします。</value>
+  </data>
+  <data name="WebSettingsQtUpdateConfirm" xml:space="preserve">
+    <value>値を上書きしますか？</value>
+  </data>
+  <data name="WebSettingsQtUpdated" xml:space="preserve">
+    <value>更新済み</value>
+  </data>
+  <data name="WebSettingsQtAddDevice" xml:space="preserve">
+    <value>デバイスを追加</value>
+  </data>
+  <data name="WebSettingsQtRemoveEntry" xml:space="preserve">
+    <value>削除</value>
+  </data>
+  <data name="WebSettingsQtMuteEntry" xml:space="preserve">
+    <value>ミュート中</value>
+  </data>
+  <data name="WebSettingsQtNoDeviceEntries" xml:space="preserve">
+    <value>保存されたデバイス音量はありません。</value>
+  </data>
+  <data name="WebSettingsQtNoAppEntries" xml:space="preserve">
+    <value>保存されたアプリ音量はありません。</value>
+  </data>
+  <data name="WebSettingsQtLastApplied" xml:space="preserve">
+    <value>最後に適用</value>
+  </data>
+  <data name="WebSettingsQtCycleTitle" xml:space="preserve">
+    <value>プリセットを順に切り替える</value>
+  </data>
+  <data name="WebSettingsQtCycleDesc" xml:space="preserve">
+    <value>1 つのショートカットでリスト順にプリセットを切り替え、最後まで行くと最初に戻ります。</value>
+  </data>
+  <data name="WebSettingsQtNotificationTitle" xml:space="preserve">
+    <value>確認</value>
+  </data>
+  <data name="WebSettingsQtNotificationDuration" xml:space="preserve">
+    <value>通知の表示時間</value>
+  </data>
+  <data name="WebSettingsQtNotificationDurationDesc" xml:space="preserve">
+    <value>確認表示が画面に残る時間です。</value>
+  </data>
+  <data name="SettingsTrayIconDeviceType" xml:space="preserve">
+    <value>出力デバイスの種類を表示</value>
+  </data>
+  <data name="SettingsTrayIconDeviceTypeDesc" xml:space="preserve">
+    <value>既定の出力に基づくヘッドフォンまたはモニターのアイコン (ヘッドセットはヘッドフォンとして表示されます)。スピーカーは通常のアイコンのままです。元のアイコンでは利用できません。</value>
+  </data>
+  <data name="WebSettingsRequiresModernIcon" xml:space="preserve">
+    <value>デバイスの種類を表示するには、元のアイコンをオフにしてください。</value>
+  </data>
+  <data name="MediaPopupNoMedia" xml:space="preserve">
+    <value>再生中のメディアはありません</value>
+  </data>
+  <data name="MediaPopupMuteTooltip" xml:space="preserve">
+    <value>ミュート/ミュート解除</value>
+  </data>
+  <data name="MediaPopupShuffleTooltip" xml:space="preserve">
+    <value>シャッフル</value>
+  </data>
+  <data name="MediaPopupRepeatTooltip" xml:space="preserve">
+    <value>リピート</value>
+  </data>
+  <data name="SettingsTickSound" xml:space="preserve">
+    <value>ティック音</value>
+  </data>
+  <data name="SettingsTickSoundDesc" xml:space="preserve">
+    <value>選択時に 1 回再生されるため、音を確認できます。</value>
+  </data>
+  <data name="SettingsTickSoundClassic" xml:space="preserve">
+    <value>クラシック</value>
+  </data>
+  <data name="SettingsTickSoundCrystal" xml:space="preserve">
+    <value>クリスタル</value>
+  </data>
+  <data name="SettingsTickSoundLow" xml:space="preserve">
+    <value>低</value>
+  </data>
+  <data name="SettingsTickSoundMuffled" xml:space="preserve">
+    <value>こもった音</value>
+  </data>
+  <data name="SettingsTickSoundSharp" xml:space="preserve">
+    <value>シャープ</value>
+  </data>
+  <data name="WebSettingsLanguage" xml:space="preserve">
+    <value>言語</value>
+  </data>
+  <data name="WebSettingsLanguageDesc" xml:space="preserve">
+    <value>次回 BetterTrumpet を起動したときに有効になります。</value>
+  </data>
+  <data name="WebSettingsLanguageSystem" xml:space="preserve">
+    <value>Windows と同じ</value>
   </data>
 </root>
