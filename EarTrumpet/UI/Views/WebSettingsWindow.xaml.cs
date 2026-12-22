@@ -737,7 +737,7 @@ namespace EarTrumpet.UI.Views
 
             var payload = new
             {
-                appName = "BetterTrumpet",
+                appName = "BetterTrumpet 日本語版",
                 locale = CultureInfo.CurrentUICulture.Name,
                 categories,
                 labels = StripTrailingColons(new Dictionary<string, string>
@@ -968,7 +968,7 @@ namespace EarTrumpet.UI.Views
                 },
                 status = new
                 {
-                    version = about?.AboutText ?? $"v{App.PackageVersion}",
+                    version = about?.AboutText ?? $"v{App.PackageVersion}.1",
                     health = LocalizeHealthSummary(about?.HealthSummary),
                     updateText = updates?.UpdateStatusText ?? string.Empty,
                     updateDetail = updates?.LastCheckText ?? string.Empty,

@@ -111,7 +111,7 @@
     <value>再生デバイスが接続されてないようです。</value>
   </data>
   <data name="NoDeviceTrayText" xml:space="preserve">
-    <value>EarTrumpet: 再生デバイスなし</value>
+    <value>BetterTrumpet 日本語版: 再生デバイスなし</value>
   </data>
   <data name="PlaybackDevicesText" xml:space="preserve">
     <value>再生デバイス</value>
@@ -120,7 +120,7 @@
     <value>録音デバイス</value>
   </data>
   <data name="SettingsWindowText" xml:space="preserve">
-    <value>EarTrumpet 設定</value>
+    <value>BetterTrumpet 日本語版 設定</value>
   </data>
   <data name="SoundsControlPanelText" xml:space="preserve">
     <value>サウンド</value>
