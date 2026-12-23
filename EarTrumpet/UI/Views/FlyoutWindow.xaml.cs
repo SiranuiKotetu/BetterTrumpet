@@ -713,6 +713,46 @@ namespace EarTrumpet.UI.Views
                     break;
             }
 
+            var flyoutPosition = App.Settings?.FlyoutPosition ?? AppSettings.FlyoutPositionMode.TrayIcon;
+            switch (flyoutPosition)
+            {
+                case AppSettings.FlyoutPositionMode.TrayIcon:
+                    if (trayIconBounds.HasValue)
+                    {
+                        var iconCenterX = trayIconBounds.Value.Left + (trayIconBounds.Value.Width / 2);
+                        var iconCenterY = trayIconBounds.Value.Top + (trayIconBounds.Value.Height / 2);
+
+                        if (taskbar.IsHorizontal)
+                        {
+                            left = iconCenterX - (flyoutWidth / 2);
+                        }
+                        else
+                        {
+                            top = iconCenterY - (flyoutHeight / 2);
+                        }
+                    }
+                    break;
+                case AppSettings.FlyoutPositionMode.TopLeft:
+                    left = adjustedWorkingAreaLeft + xOffset;
+                    top = adjustedWorkingAreaTop + yOffset;
+                    break;
+                case AppSettings.FlyoutPositionMode.TopRight:
+                    left = adjustedWorkingAreaRight - flyoutWidth - xOffset;
+                    top = adjustedWorkingAreaTop + yOffset;
+                    break;
+                case AppSettings.FlyoutPositionMode.BottomLeft:
+                    left = adjustedWorkingAreaLeft + xOffset;
+                    top = adjustedWorkingAreaBottom - flyoutHeight - yOffset;
+                    break;
+                case AppSettings.FlyoutPositionMode.BottomRight:
+                    left = adjustedWorkingAreaRight - flyoutWidth - xOffset;
+                    top = adjustedWorkingAreaBottom - flyoutHeight - yOffset;
+                    break;
+                case AppSettings.FlyoutPositionMode.TaskbarEdge:
+                default:
+                    break;
+            }
+
             left = Clamp(left, adjustedWorkingAreaLeft + xOffset, adjustedWorkingAreaRight - flyoutWidth - xOffset);
             top = Clamp(top, adjustedWorkingAreaTop + yOffset, adjustedWorkingAreaBottom - flyoutHeight - yOffset);
 

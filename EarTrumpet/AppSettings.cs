@@ -1982,6 +1982,26 @@ namespace EarTrumpet
             }
         }
 
+        public enum FlyoutPositionMode
+        {
+            TaskbarEdge = 0,
+            TrayIcon = 1,
+            TopLeft = 2,
+            TopRight = 3,
+            BottomLeft = 4,
+            BottomRight = 5,
+        }
+
+        public FlyoutPositionMode FlyoutPosition
+        {
+            get
+            {
+                var val = _settings.Get("FlyoutPosition", (int)FlyoutPositionMode.TrayIcon);
+                return Enum.IsDefined(typeof(FlyoutPositionMode), val) ? (FlyoutPositionMode)val : FlyoutPositionMode.TrayIcon;
+            }
+            set => _settings.Set("FlyoutPosition", (int)value);
+        }
+
         public WINDOWPLACEMENT? FullMixerWindowPlacement
         {
             get => _settings.Get("FullMixerWindowPlacement", default(WINDOWPLACEMENT?));

@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <root>
   <!-- 
     Microsoft ResX Schema 
@@ -1955,6 +1955,31 @@ Details: {0}</value>
   </data>
   <data name="SettingsDeviceChangeNotifyDesc" xml:space="preserve">
     <value>Toast when the default playback device switches</value>
+  </data>
+
+  <data name="SettingsFlyoutPosition" xml:space="preserve">
+    <value>Flyout position</value>
+  </data>
+  <data name="SettingsFlyoutPositionDesc" xml:space="preserve">
+    <value>Choose where the flyout appears when opened.</value>
+  </data>
+  <data name="SettingsFlyoutPositionTaskbarEdge" xml:space="preserve">
+    <value>Near taskbar (default)</value>
+  </data>
+  <data name="SettingsFlyoutPositionTrayIcon" xml:space="preserve">
+    <value>Near tray icon</value>
+  </data>
+  <data name="SettingsFlyoutPositionTopLeft" xml:space="preserve">
+    <value>Top left</value>
+  </data>
+  <data name="SettingsFlyoutPositionTopRight" xml:space="preserve">
+    <value>Top right</value>
+  </data>
+  <data name="SettingsFlyoutPositionBottomLeft" xml:space="preserve">
+    <value>Bottom left</value>
+  </data>
+  <data name="SettingsFlyoutPositionBottomRight" xml:space="preserve">
+    <value>Bottom right</value>
   </data>
   <data name="SettingsNotifyOnDeviceChange" xml:space="preserve">
     <value>Show a notification when the default device changes</value>

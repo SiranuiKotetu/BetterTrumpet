@@ -1,4 +1,4 @@
-using EarTrumpet.DataModel;
+﻿using EarTrumpet.DataModel;
 using EarTrumpet.Extensions;
 using EarTrumpet.Interop;
 using EarTrumpet.Interop.Helpers;
@@ -416,6 +416,12 @@ namespace EarTrumpet.UI.Views
                     break;
                 case "notifyOnDeviceChange":
                     App.Settings.NotifyOnDefaultDeviceChange = valueElement.GetBoolean();
+                    break;
+                case "flyoutPosition":
+                    App.Settings.FlyoutPosition = (AppSettings.FlyoutPositionMode)Math.Max(0, Math.Min(5, valueElement.GetInt32()));
+                    break;
+                case "flyoutPosition":
+                    App.Settings.FlyoutPosition = (AppSettings.FlyoutPositionMode)Math.Max(0, Math.Min(5, valueElement.GetInt32()));
                     break;
                 case "showDeviceSwitchNotification":
                     App.Settings.ShowDeviceSwitchNotification = valueElement.GetBoolean();
@@ -898,6 +904,7 @@ namespace EarTrumpet.UI.Views
                     useVolumeTickSound = App.Settings.UseVolumeTickSound,
                     tickSoundIndex = (int)App.Settings.TickSound,
                     notifyOnDeviceChange = App.Settings.NotifyOnDefaultDeviceChange,
+                    flyoutPosition = (int)App.Settings.FlyoutPosition,
                     showDeviceSwitchNotification = App.Settings.ShowDeviceSwitchNotification,
                     useFocusLostVolume = App.Settings.UseFocusLostVolume,
                     focusLostAttenuatePercent = App.Settings.FocusLostAttenuatePercent,

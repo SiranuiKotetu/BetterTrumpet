@@ -1,4 +1,4 @@
-
+﻿
 
 namespace EarTrumpet.UI.ViewModels
 {
@@ -69,6 +69,27 @@ namespace EarTrumpet.UI.ViewModels
             get => _settings.NotifyOnDeviceHotkeyChange;
             set => _settings.NotifyOnDeviceHotkeyChange = value;
         }
+
+        public int FlyoutPositionIndex
+        {
+            get => (int)_settings.FlyoutPosition;
+            set
+            {
+                if (value < 0 || value > 5) return;
+                _settings.FlyoutPosition = (AppSettings.FlyoutPositionMode)value;
+                RaisePropertyChanged(nameof(FlyoutPositionIndex));
+            }
+        }
+
+        public string[] FlyoutPositionOptions { get; } =
+        {
+            Properties.Resources.SettingsFlyoutPositionTaskbarEdge,
+            Properties.Resources.SettingsFlyoutPositionTrayIcon,
+            Properties.Resources.SettingsFlyoutPositionTopLeft,
+            Properties.Resources.SettingsFlyoutPositionTopRight,
+            Properties.Resources.SettingsFlyoutPositionBottomLeft,
+            Properties.Resources.SettingsFlyoutPositionBottomRight,
+        };
 
         public bool UseFocusLostVolume
         {

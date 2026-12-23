@@ -1,4 +1,4 @@
-export type SettingValue = boolean | number | string;
+﻿export type SettingValue = boolean | number | string;
 
 export type SettingKey =
   | "runAtStartup"
@@ -12,6 +12,7 @@ export type SettingKey =
   | "useVolumeTickSound"
   | "tickSoundIndex"
   | "notifyOnDeviceChange"
+  | "flyoutPosition"
   | "showDeviceSwitchNotification"
   | "useFocusLostVolume"
   | "focusLostAttenuatePercent"

@@ -641,4 +641,29 @@
   <data name="SettingsAbsoluteVolumeUpText" xml:space="preserve">
     <value>すべてのデバイスの音量を上げる</value>
   </data>
+
+  <data name="SettingsFlyoutPosition" xml:space="preserve">
+    <value>フライアウトの表示位置</value>
+  </data>
+  <data name="SettingsFlyoutPositionDesc" xml:space="preserve">
+    <value>フライアウトを開くときの表示位置を選びます。</value>
+  </data>
+  <data name="SettingsFlyoutPositionTaskbarEdge" xml:space="preserve">
+    <value>タスクバー基準（既定）</value>
+  </data>
+  <data name="SettingsFlyoutPositionTrayIcon" xml:space="preserve">
+    <value>トレイアイコン付近</value>
+  </data>
+  <data name="SettingsFlyoutPositionTopLeft" xml:space="preserve">
+    <value>左上</value>
+  </data>
+  <data name="SettingsFlyoutPositionTopRight" xml:space="preserve">
+    <value>右上</value>
+  </data>
+  <data name="SettingsFlyoutPositionBottomLeft" xml:space="preserve">
+    <value>左下</value>
+  </data>
+  <data name="SettingsFlyoutPositionBottomRight" xml:space="preserve">
+    <value>右下</value>
+  </data>
 </root>
