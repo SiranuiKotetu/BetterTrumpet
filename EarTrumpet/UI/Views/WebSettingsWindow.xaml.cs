@@ -420,9 +420,6 @@ namespace EarTrumpet.UI.Views
                 case "flyoutPosition":
                     App.Settings.FlyoutPosition = (AppSettings.FlyoutPositionMode)Math.Max(0, Math.Min(5, valueElement.GetInt32()));
                     break;
-                case "flyoutPosition":
-                    App.Settings.FlyoutPosition = (AppSettings.FlyoutPositionMode)Math.Max(0, Math.Min(5, valueElement.GetInt32()));
-                    break;
                 case "showDeviceSwitchNotification":
                     App.Settings.ShowDeviceSwitchNotification = valueElement.GetBoolean();
                     break;
