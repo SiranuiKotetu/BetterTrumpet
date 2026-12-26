@@ -622,7 +622,16 @@ namespace EarTrumpet.UI.Views
         private void PositionWindowRelativeToTaskbarCore(WindowsTaskbar.State taskbar)
         {
             var trayIconBounds = GetTrayIconBoundsForPositioning();
-            var containingScreen = GetContainingScreen(taskbar, trayIconBounds);
+            // A pinned corner belongs to the primary monitor. The detected
+            // taskbar can sit on another monitor (custom dock/top bar, or a
+            // taskbar rect straddling the boundary), and using that screen
+            // here sent a TopRight flyout to the primary's left edge: the
+            // auto-hide adjustment moved the working-area left past its
+            // right, and the clamp then returned that left value.
+            bool isPinned = App.Settings.FlyoutPosition != FlyoutPositionKind.Auto;
+            var containingScreen = isPinned
+                ? (Forms.Screen.PrimaryScreen ?? GetContainingScreen(taskbar, trayIconBounds))
+                : GetContainingScreen(taskbar, trayIconBounds);
 
             // We're not ready if we don't have a taskbar and monitor. (e.g. RDP transition)
             if (containingScreen == null)
@@ -647,7 +656,7 @@ namespace EarTrumpet.UI.Views
             // reaches into Taskbar space. This accounts for 0..n docked windows that may not
             // push the working area out far enough.
 
-            if (taskbar.IsAutoHideEnabled && taskbar.ContainingScreen != null && taskbar.ContainingScreen.DeviceName == containingScreen.DeviceName)
+            if (!isPinned && taskbar.IsAutoHideEnabled && taskbar.ContainingScreen != null && taskbar.ContainingScreen.DeviceName == containingScreen.DeviceName)
             {
                 switch (taskbar.Location)
                 {
@@ -757,6 +766,7 @@ namespace EarTrumpet.UI.Views
             left = Clamp(left, adjustedWorkingAreaLeft + xOffset, adjustedWorkingAreaRight - flyoutWidth - xOffset);
             top = Clamp(top, adjustedWorkingAreaTop + yOffset, adjustedWorkingAreaBottom - flyoutHeight - yOffset);
 
+            Trace.WriteLine($"FlyoutWindow Position: pinned={flyoutPosition}, screen={containingScreen.DeviceName}, workArea=[{adjustedWorkingAreaLeft},{adjustedWorkingAreaTop},{adjustedWorkingAreaRight},{adjustedWorkingAreaBottom}], left={left:0}, top={top:0}");
             bool anchorTop = flyoutPosition == FlyoutPositionKind.TopRight ||
                              flyoutPosition == FlyoutPositionKind.TopLeft ||
                              (flyoutPosition == FlyoutPositionKind.Auto &&

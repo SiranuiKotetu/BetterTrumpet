@@ -1,7 +1,7 @@
 [Setup]
 AppName=BetterTrumpet
 AppVersion=3.5.3
-AppVerName=BetterTrumpet JP 3.5.3.2
+AppVerName=BetterTrumpet JP 3.5.3.3
 AppPublisher=xammen
 AppPublisherURL=https://bettertrumpet.hiii.boo
 AppSupportURL=https://github.com/xammen/BetterTrumpet/issues
@@ -21,11 +21,11 @@ DisableProgramGroupPage=yes
 PrivilegesRequired=lowest
 PrivilegesRequiredOverridesAllowed=dialog
 LicenseFile=LICENSE
-VersionInfoVersion=3.5.3.2
+VersionInfoVersion=3.5.3.3
 VersionInfoCompany=BetterTrumpet
 VersionInfoDescription=BetterTrumpet - Windows Volume Control
 VersionInfoProductName=BetterTrumpet JP
-VersionInfoProductVersion=3.5.3.2
+VersionInfoProductVersion=3.5.3.3
 MinVersion=10.0.17134
 
 [Languages]
